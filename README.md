@@ -4,7 +4,7 @@
 
 B.Sc. Final Year Design Project (FYDP), Department of Computer Science and Engineering, Daffodil International University, Dhaka, Bangladesh (December 2026).
 
-> **Status:** the thesis is complete. A journal manuscript based on it is **in preparation and has not been submitted**. `docs/Journal_Manuscript_Draft.pdf` is a working draft, not a published or accepted paper.
+> **Status:** the thesis is complete. A journal manuscript based on it is **in preparation and has not been submitted**. It is not a published or accepted paper and should not be cited as one.
 
 ## Authors and supervision
 
@@ -41,13 +41,17 @@ Few studies of ChatGPT adoption look at academic stress and trust together. This
 ## Repository layout
 
 ```
-docs/          Final report (PDF), journal manuscript draft (PDF), defence slides
-notebooks/     ml_analysis_pipeline.ipynb  - Phases 0-8: audit, cleaning, statistics, regression, ANN, DNN+SHAP, classification
-scripts/       Supporting scripts for classification cross-checks
+docs/          Project report (PDF) and defence slides
+notebooks/     ml_analysis_pipeline.ipynb  - audit, cleaning, statistics, regression, ANN, DNN+SHAP, classification
 data/          Cleaned survey data, SmartPLS input, item mapping, cleaning log, demographic profile
+  cleaning-audit/   Duplicate and excluded-record audit files
+  raw/              Raw survey export (before cleaning)
 instrument/    Constructs and measurement items
-results/       SmartPLS 4 outputs, with and without the moderator
-figures/       Figures used in the report (conceptual model and Chapter 4 figures)
+results/       SmartPLS 4 outputs
+  smartpls-with-moderator/      Model with Trust as moderator
+  smartpls-without-moderator/   Baseline model without the moderator
+figures/       Images used in the report
+  report_images/
 ```
 
 ## Constructs
@@ -65,11 +69,11 @@ Item wording is in `data/item_mapping.csv`.
 
 ## Reproducing the analysis
 
-The notebook and scripts were written for **Google Colab** and read from a Google Drive path (`/content/drive/MyDrive/Sami_1582/...`). To run them:
+The notebook was written for **Google Colab** and reads from a Google Drive path. To run it:
 
 1. Upload `data/cleaned_master_dataset.csv` to your own Drive folder.
 2. Change the input path at the top of each phase in the notebook.
-3. Run the phases in order (0 to 8). Phase 3 creates the fixed train/test split that later phases reuse.
+3. Run the phases in order. The train/test split is created once and reused by later phases.
 
 ```bash
 pip install -r requirements.txt
@@ -79,9 +83,9 @@ The PLS-SEM results were produced in **SmartPLS 4** and are provided as exported
 
 ## Data and privacy
 
-- Responses are anonymous (respondent IDs only). The survey timestamp column was removed from the shared file.
-- Original raw responses are not included.
-- Please do not try to identify respondents.
+- Responses are anonymous: no names or email addresses were collected.
+- The survey export includes a submission timestamp column. Please do not try to identify respondents.
+- The cleaned and raw data files are shared for academic reference.
 
 ## Citation
 
@@ -89,4 +93,4 @@ If you use this work, please cite it using `CITATION.cff`. Do not cite the manus
 
 ## License
 
-Code is released under the MIT License (see `LICENSE`). The report, slides, manuscript draft and data are shared for academic reference; please contact the authors before reuse.
+Code is released under the MIT License (see `LICENSE`). The report, slides and data are shared for academic reference; please contact the authors before reuse.
