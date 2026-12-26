@@ -1,0 +1,29 @@
+﻿Construct,Construct_Code,Final_Item_Code,Questionnaire_Doc_Code_if_different,CSV_Column_Header,CSV_Column_Index_0based
+Perceived Ease of Use,PEOU,PEOU1,,ChatGPT is user-friendly and easy to adapt.,9
+Perceived Ease of Use,PEOU,PEOU2,,"For my studies, it is easy to access ChatGPT.",10
+Perceived Ease of Use,PEOU,PEOU3,,ChatGPT is easy to understand and interact with.,11
+Perceived Ease of Use,PEOU,PEOU4,,I feel that the skills required to use ChatGPT are basic.,12
+Perceived Ease of Use,PEOU,PEOU5,,Acquiring study-related information via ChatGPT is simple.,13
+Perceived Ease of Use,PEOU,PEOU6,,"Using ChatGPT, I can complete tasks and find answers with little effort.",14
+Perceived Usefulness,PU,PU1,,ChatGPT assists me in my academic work.,15
+Perceived Usefulness,PU,PU2,,I believe that using ChatGPT improves my learning.,16
+Perceived Usefulness,PU,PU3,,ChatGPT responds to my questions and expectations with helpful answers.,17
+Perceived Usefulness,PU,PU4,,ChatGPT enables me to increase learning quality and efficacy.,18
+Perceived Usefulness,PU,PU5,,ChatGPT helps me solve study-related problems more efficiently.,19
+Academic Stress,AS,AS1,,I feel overwhelmed by the amount of work I have to do.,20
+Academic Stress,AS,AS2,,I feel anxious when I have to meet tight deadlines.,21
+Academic Stress,AS,AS3,,I worry about not being able to meet the performance standards expected of me.,22
+Academic Stress,AS,AS4,,I feel that my academic workload causes me significant stress.,23
+Academic Stress,AS,AS5,,I often feel stressed about managing my academic or professional responsibilities.,24
+Trust,TR,TR1,PT1,I believe using ChatGPT for interaction is sufficiently secure.,25
+Trust,TR,TR2,PT2,I trust that all activities I do on ChatGPT will be confidential and secure.,26
+Trust,TR,TR3,PT3,I feel that ChatGPT maintains the privacy of my private data.,27
+Trust,TR,TR4,PT4,I believe that ChatGPT will prevent anyone from accessing my personal information.,28
+Behavioral Intention,BI,BI1,,"If my university permits it, I intend to use ChatGPT for my academic work.",29
+Behavioral Intention,BI,BI2,,I intend to use ChatGPT to get answers to questions related to my academic work.,30
+Behavioral Intention,BI,BI3,,I feel that I would use ChatGPT for academic purposes.,31
+Behavioral Intention,BI,BI4,,I believe I will continue to use ChatGPT for my academic work.,32
+Behavioral Intention,BI,BI5,,I am willing to use ChatGPT whenever I need help with my academic work.,33
+Actual Use,AU,AU1,,I use ChatGPT on a regular basis.,34
+Actual Use,AU,AU2,,"I use ChatGPT for a variety of tasks, such as information seeking, learning, and content creation.",35
+Actual Use,AU,AU3,,I rely on ChatGPT as an essential tool for my daily academic and personal activities.,36

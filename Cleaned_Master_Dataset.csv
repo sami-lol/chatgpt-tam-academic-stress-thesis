@@ -1,0 +1,554 @@
+﻿RespondentID,PEOU1,PEOU2,PEOU3,PEOU4,PEOU5,PEOU6,PU1,PU2,PU3,PU4,PU5,AS1,AS2,AS3,AS4,AS5,TR1,TR2,TR3,TR4,BI1,BI2,BI3,BI4,BI5,AU1,AU2,AU3,Gender,Age,Current_Status,University_raw,Department_raw,ChatGPT_Experience,Used_ChatGPT_Academic_Purposes,Timestamp_raw
+R001,4,4,5,5,4,5,3,4,5,5,5,4,4,5,3,5,4,3,5,3,3,4,5,4,2,5,4,5,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,2026/11/24 12:18:16 AM GMT+6
+R002,4,5,4,4,5,4,4,4,4,5,4,4,4,4,5,4,2,3,2,4,4,2,2,2,4,2,2,2,Male,25-34 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,2026/11/24 12:25:51 AM GMT+6
+R003,2,3,2,3,3,3,4,5,5,3,5,2,2,4,3,2,3,3,2,3,4,3,1,4,5,3,5,4,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,2026/11/24 12:28:00 AM GMT+6
+R004,4,4,5,5,4,3,4,4,5,4,4,4,2,2,2,4,2,2,2,1,2,2,2,2,4,2,2,3,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,2026/11/24 12:28:39 AM GMT+6
+R005,1,1,1,1,1,1,1,1,1,1,1,3,3,3,2,3,3,5,3,3,3,3,1,2,5,3,4,2,Male,18-24 years,Bachelor's Student,DUET,CSE,Low,Yes,2026/11/24 1:23:51 AM GMT+6
+R006,4,4,4,4,4,5,4,5,5,4,4,4,4,4,5,5,2,2,2,3,4,2,2,2,2,2,2,1,Male,18-24 years,Bachelor's Student,Daffodil International University,COMPUTER SCIENCE AND ENGINEERING,Low,Yes,2026/11/24 10:45:47 AM GMT+6
+R007,5,5,5,5,5,3,5,4,5,3,1,2,3,3,2,2,3,5,5,3,1,4,1,3,2,3,2,4,Female,18-24 years,Bachelor's Student,CCN University of Science and Technology ,CSE,Low,Yes,2026/11/24 12:14:23 PM GMT+6
+R008,5,3,3,3,3,2,3,4,4,4,2,4,4,5,2,5,4,3,3,5,2,1,2,1,1,1,1,2,Prefer not to say,25-34 years,Bachelor's Student,Diu,CSE,Good,Yes,2026/11/24 12:35:54 PM GMT+6
+R009,1,1,1,2,1,1,2,3,2,1,1,3,1,2,2,3,1,1,1,1,4,4,1,2,2,3,3,4,Male,18-24 years,Bachelor's Student,DIU,SWE,High,Yes,2026/11/24 12:46:46 PM GMT+6
+R010,3,4,5,4,4,4,2,1,2,3,3,3,3,3,2,3,1,2,1,3,5,4,4,2,5,4,4,3,Male,25-34 years,Bachelor's Student,Daffodil International university ,CSE,High,Yes,2026/11/24 12:50:32 PM GMT+6
+R011,4,4,4,3,2,3,4,4,4,4,4,5,5,5,5,5,2,2,1,3,4,4,4,4,4,4,4,4,Male,25-34 years,Bachelor's Student,DU,EEE,High,Yes,2026/11/24 12:54:29 PM GMT+6
+R012,2,5,3,3,3,4,4,3,3,3,4,3,4,4,3,3,1,2,1,1,1,3,1,3,5,3,3,2,Female,25-34 years,Master's Student,MBSTU,ICT,High,Yes,2026/11/24 12:56:42 PM GMT+6
+R013,2,2,3,1,1,3,4,3,3,4,3,2,2,4,2,4,1,2,1,1,2,1,4,3,1,2,2,2,Male,25-34 years,Bachelor's Student,MBSTU,ICT,Good,Yes,2026/11/24 12:59:10 PM GMT+6
+R014,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,3,4,4,3,3,3,4,4,4,4,4,4,4,Female,18-24 years,Bachelor's Student,International University of Business Agriculture and Technology ,CSE,Good,Yes,2026/11/24 12:59:42 PM GMT+6
+R015,2,2,2,2,3,1,1,3,1,1,2,2,3,4,3,4,2,1,3,2,5,3,3,3,3,1,2,1,Male,18-24 years,Bachelor's Student,Iubat,CSE,High,Yes,2026/11/24 1:01:43 PM GMT+6
+R016,3,5,5,3,3,5,5,3,3,4,4,4,4,4,5,5,4,4,3,5,5,4,5,4,5,5,5,5,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,2026/11/24 1:08:26 PM GMT+6
+R017,2,2,2,1,2,1,5,4,3,3,3,3,4,4,4,2,2,3,4,5,4,2,3,2,2,2,2,1,Female,18-24 years,Bachelor's Student,IUBAT university ,BCSE,Good,Yes,2026/11/24 1:15:56 PM GMT+6
+R018,3,3,3,3,3,3,3,3,1,1,2,2,3,1,2,4,1,2,2,4,4,2,4,2,4,2,3,2,Male,18-24 years,Bachelor's Student,Daffodil international University ,TE,Good,Yes,2026/11/24 1:21:29 PM GMT+6
+R019,4,5,5,5,4,5,2,4,4,3,3,2,5,2,2,2,5,5,5,5,3,4,2,3,4,4,4,2,Male,18-24 years,Bachelor's Student,Dhaka University ,CSE,Good,Yes,2026/11/24 1:26:32 PM GMT+6
+R020,4,5,4,4,5,4,5,4,4,4,5,4,4,4,4,4,4,4,5,4,4,5,4,4,4,5,4,4,Male,25-34 years,Master's Student,Dhaka University ,CSE,Good,Yes,2026/11/24 1:33:39 PM GMT+6
+R021,3,3,3,4,4,3,4,3,3,5,4,1,1,3,4,2,5,5,4,1,3,2,3,2,3,3,5,3,Male,18-24 years,Bachelor's Student,Rajshahi University ,EEE,Good,Yes,2026/11/24 1:37:51 PM GMT+6
+R022,4,4,4,4,4,4,4,4,4,4,4,4,4,4,5,4,4,4,4,4,4,1,2,4,4,4,3,2,Female,18-24 years,Bachelor's Student,Jahangirnagar University ,MANAGEMENT STUDIES,Good,Yes,2026/11/24 1:38:58 PM GMT+6
+R023,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,4,4,4,4,1,Male,25-34 years,Bachelor's Student,BIRDEM Nursing College ,Department of Nursing,Good,Yes,2026/11/24 1:39:34 PM GMT+6
+R024,5,3,3,3,4,5,3,4,2,3,3,2,4,2,4,3,3,3,2,4,4,2,3,3,4,5,5,5,Male,18-24 years,Bachelor's Student,IUBAT,CSE,Good,Yes,2026/11/24 1:42:12 PM GMT+6
+R025,5,2,4,4,3,3,3,2,1,3,1,4,4,4,4,3,3,3,3,2,2,3,3,5,4,2,2,3,Male,18-24 years,Bachelor's Student,Jahangirnagar University ,MANAGEMENT STUDIES ,High,Yes,2026/11/24 1:46:35 PM GMT+6
+R026,3,5,3,4,3,3,4,4,4,4,4,3,3,3,3,3,3,4,3,3,3,3,4,4,4,4,4,4,Female,18-24 years,Bachelor's Student,Jahangirnagar University ,BMB,Good,Yes,2026/11/24 1:48:30 PM GMT+6
+R027,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,1,2,3,4,4,4,4,4,5,4,4,Male,18-24 years,Bachelor's Student,IUBAT,CSE ,High,Yes,2026/11/24 1:49:53 PM GMT+6
+R028,1,3,4,3,4,3,4,3,3,4,4,4,4,4,5,5,2,2,3,4,4,5,4,3,3,4,3,4,Female,18-24 years,Bachelor's Student,International University of Business Agriculture& Technology     ,BCSE,Good,Yes,2026/11/24 1:51:30 PM GMT+6
+R029,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,4,5,5,5,5,5,5,5,5,Female,18-24 years,Bachelor's Student,ULAB,COMPUTER SCIENCE AND ENGINEERING ,Low,Yes,2026/11/24 1:52:52 PM GMT+6
+R030,4,5,5,4,4,5,4,4,5,4,5,5,4,5,4,4,5,4,4,5,4,4,5,5,4,5,4,4,Female,18-24 years,Bachelor's Student,Jahangirnagar University ,MANAGEMENT STUDIES,High,Yes,2026/11/24 1:54:05 PM GMT+6
+R031,2,1,2,1,1,2,5,5,5,4,4,4,5,2,4,4,4,5,4,4,5,5,5,5,5,4,4,5,Male,25-34 years,Bachelor's Student,International University of Business Agriculture and Technology,COMPUTER SCIENCE,Good,Yes,2026/11/24 1:58:11 PM GMT+6
+R032,2,2,3,1,1,1,2,1,2,1,1,4,4,5,5,4,4,3,3,5,4,5,5,4,5,4,4,4,Female,18-24 years,Bachelor's Student,IUBAT ,BCSE,Good,Yes,2026/11/24 1:59:26 PM GMT+6
+R033,1,3,4,3,4,3,5,3,4,5,5,2,1,2,2,3,1,1,2,1,3,5,4,4,4,4,2,3,Female,18-24 years,Bachelor's Student,IUBAT ,CSE ,Good,Yes,2026/11/24 2:02:17 PM GMT+6
+R034,4,4,4,4,3,3,2,2,3,2,2,2,1,2,1,2,4,3,3,3,3,2,4,3,2,3,1,3,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,2026/11/24 2:15:23 PM GMT+6
+R035,3,4,4,4,3,4,5,3,5,5,2,5,4,5,5,5,2,1,1,3,2,4,2,2,3,1,2,4,Female,18-24 years,Bachelor's Student,Dhaka university ,CLOTHING AND TEXTILE,Good,Yes,2026/11/24 2:22:15 PM GMT+6
+R036,4,5,4,3,5,4,3,2,1,3,1,2,1,4,1,1,1,3,1,1,3,3,4,3,3,4,3,2,Male,18-24 years,Bachelor's Student,IUBAT ,BCSE,Good,Yes,2026/11/24 2:26:42 PM GMT+6
+R037,5,3,3,4,4,4,5,4,5,4,4,4,4,5,4,4,5,4,3,3,4,5,4,5,4,5,5,5,Female,18-24 years,Bachelor's Student,Government College of applied human science ,CHILD DEVELOPMENT AND SOCIAL RELATIONSHIP ,Good,Yes,2026/11/24 2:28:43 PM GMT+6
+R038,4,4,4,4,5,4,4,4,4,4,5,2,2,2,2,3,4,5,4,4,4,5,5,4,4,4,4,5,Female,18-24 years,Bachelor's Student,International University of Business Agriculture and Technology (IUBAT),COMPUTER SCIENCE AND ENGINEERING ,Good,Yes,2026/11/24 2:38:47 PM GMT+6
+R039,3,4,3,5,3,3,5,5,4,5,4,3,4,4,3,5,5,5,4,5,5,5,5,5,5,3,4,3,Male,18-24 years,Bachelor's Student,Iubat,CSE,High,Yes,2026/11/24 2:48:15 PM GMT+6
+R040,1,3,3,3,3,1,3,4,4,2,2,3,2,3,4,4,4,3,5,2,3,5,2,2,3,5,4,5,Female,18-24 years,Bachelor's Student,International university of business agriculture and technology ,CSE,Good,Yes,2026/11/24 2:56:48 PM GMT+6
+R041,5,4,4,5,5,5,3,4,2,3,3,2,4,1,3,2,3,3,4,1,3,5,2,5,4,4,4,4,Male,25-34 years,Bachelor's Student,American International University Bangladesh ,CS  ,Good,Yes,2026/11/24 2:59:26 PM GMT+6
+R042,5,5,4,4,4,5,4,5,4,4,4,2,1,2,1,3,4,3,3,4,5,2,4,4,3,5,4,5,Male,18-24 years,Bachelor's Student,Aiub,CSE,Good,Yes,2026/11/24 3:03:49 PM GMT+6
+R043,1,1,3,3,1,2,1,2,1,3,2,3,3,5,3,2,2,3,3,2,3,3,3,3,4,1,2,1,Male,25-34 years,Bachelor's Student,American International University Bangladesh ,CSE,High,Yes,2026/11/24 3:11:06 PM GMT+6
+R044,4,3,3,1,1,3,2,3,2,3,3,3,3,4,4,3,4,4,4,2,4,3,1,3,2,3,3,3,Male,18-24 years,Bachelor's Student,American International University  Bangladesh ,CSE,Good,Yes,2026/11/24 3:13:41 PM GMT+6
+R045,3,3,4,3,4,1,3,4,5,5,3,2,2,3,3,1,5,5,5,4,4,5,3,5,3,4,3,4,Male,18-24 years,Bachelor's Student,Independent University Bangladesh,MARKETING ,Good,Yes,2026/11/24 3:18:53 PM GMT+6
+R046,4,4,4,5,4,4,4,5,4,4,4,4,4,2,4,5,2,2,3,2,2,2,2,1,2,2,1,2,Male,25-34 years,Bachelor's Student,AIUB,CSE,High,Yes,2026/11/24 3:23:21 PM GMT+6
+R047,4,5,5,4,4,5,4,3,3,2,4,1,2,2,1,2,3,5,3,3,5,2,1,4,1,1,1,2,Female,18-24 years,Bachelor's Student,Dhaka University ,CSE ,Good,Yes,2026/11/24 3:28:55 PM GMT+6
+R048,3,3,4,4,3,3,3,3,3,1,1,2,4,1,2,2,3,1,3,1,4,3,3,4,4,4,5,3,Female,25-34 years,Bachelor's Student,UIU,SWE,High,Yes,2026/11/24 4:04:11 PM GMT+6
+R049,5,5,5,5,5,5,3,2,4,3,3,2,2,2,1,2,1,1,3,1,2,2,3,2,2,1,1,1,Female,18-24 years,Bachelor's Student,Jahangirnagar University ,BOTANY,Good,Yes,2026/11/24 4:20:39 PM GMT+6
+R050,5,5,5,4,5,5,5,5,5,5,5,3,4,4,2,3,2,2,2,2,4,5,4,5,5,5,5,5,Male,18-24 years,Bachelor's Student,Jahangirnagar University,MANAGEMENT STUDIES,Good,Yes,2026/11/24 4:21:18 PM GMT+6
+R051,5,3,3,4,2,3,2,3,3,3,5,3,3,2,3,4,1,5,3,2,3,3,2,2,3,3,3,3,Male,18-24 years,Bachelor's Student,Daffodil International University ,SWE,Good,Yes,2026/11/24 4:32:22 PM GMT+6
+R052,2,4,3,3,2,3,3,2,2,4,3,2,1,4,2,1,2,2,1,2,4,1,3,2,3,1,3,2,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE ,Good,Yes,2026/11/24 4:34:19 PM GMT+6
+R053,5,5,3,1,4,3,5,4,5,4,3,3,4,4,2,1,3,5,3,3,5,4,5,4,2,3,1,2,Female,18-24 years,Bachelor's Student,Mawlana Bhashani Science and Technology University,ICT,High,Yes,2026/11/24 4:35:14 PM GMT+6
+R054,5,5,5,5,5,5,5,5,4,5,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,Female,18-24 years,Bachelor's Student,Daffodil International University ,DEPARTMENT OF REAL ESTATE ,Good,Yes,2026/11/24 4:36:36 PM GMT+6
+R055,3,2,2,4,2,3,2,4,3,4,3,4,5,4,5,5,4,3,1,2,4,3,5,4,5,4,5,5,Male,18-24 years,Bachelor's Student,IUBAT ,BBA,Good,Yes,2026/11/24 4:43:55 PM GMT+6
+R056,5,5,4,5,5,4,5,5,5,5,5,3,4,4,5,4,2,3,2,2,5,5,2,4,5,5,5,5,Female,18-24 years,Bachelor's Student,Chattogram University,ECONOMICS,Good,Yes,2026/11/24 4:44:54 PM GMT+6
+R057,4,4,4,4,5,5,5,4,5,5,4,5,4,4,4,4,4,4,4,4,4,5,4,4,4,4,4,5,Male,25-34 years,Bachelor's Student,BGMEA University of Fashion & Technology,TEXTILE ENGINEERING,Good,Yes,2026/11/24 5:09:34 PM GMT+6
+R058,4,4,4,4,4,4,2,1,2,1,2,3,4,3,4,4,3,3,3,2,3,2,1,2,1,2,2,4,Female,25-34 years,Master's Student,Jahangirnagar University ,INSTITUTE OF REMOTE SENSING AND GIS,High,Yes,2026/11/24 5:10:39 PM GMT+6
+R059,2,3,3,1,2,2,1,1,1,1,1,3,3,3,3,1,2,3,2,4,3,2,2,1,1,2,2,1,Male,18-24 years,Bachelor's Student,Daffodil international University ,SWE,Good,Yes,2026/11/24 5:37:13 PM GMT+6
+R060,3,3,2,4,2,3,5,5,4,5,5,5,4,5,5,4,3,4,2,2,5,5,3,4,5,5,5,3,Male,18-24 years,Bachelor's Student,Islamic university ,BBA,Good,Yes,2026/11/24 5:55:30 PM GMT+6
+R061,3,2,2,2,1,2,3,2,1,2,3,1,1,1,2,2,3,3,2,3,4,3,4,2,3,3,2,1,Female,18-24 years,Bachelor's Student,Daffodil International University ,COMPUTER SCIENCE AND ENGINEERING ,Good,Yes,2026/11/24 6:40:04 PM GMT+6
+R062,4,4,4,3,4,3,5,4,5,5,3,4,4,5,3,1,2,1,1,1,2,1,1,1,1,2,1,1,Male,18-24 years,Bachelor's Student,DU,CSE,Good,Yes,2026/11/24 6:42:44 PM GMT+6
+R063,4,4,4,4,4,5,4,5,4,5,4,5,4,5,4,5,4,4,4,5,4,4,5,4,4,4,5,4,Female,25-34 years,Bachelor's Student,DU,CSE,High,Yes,2026/11/24 6:45:20 PM GMT+6
+R064,1,3,1,2,2,1,2,2,2,3,1,2,3,1,2,2,3,4,3,3,3,2,4,2,2,3,4,3,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,2026/11/24 6:46:16 PM GMT+6
+R065,4,4,5,4,4,5,5,4,5,4,4,5,4,2,4,5,4,5,4,4,4,4,5,4,4,4,4,4,Male,25-34 years,Bachelor's Student,DIU,CIS,High,Yes,2026/11/24 6:50:33 PM GMT+6
+R066,4,5,3,5,5,4,4,4,3,2,2,3,3,3,2,1,5,5,4,5,1,2,2,2,1,2,1,1,Male,25-34 years,Master's Student,DU,SOCIAL SCIENCES,High,Yes,2026/11/24 6:54:43 PM GMT+6
+R067,5,5,5,5,5,5,4,5,5,5,5,3,3,2,1,3,4,3,5,3,3,3,2,4,2,2,3,2,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,2026/11/24 7:02:23 PM GMT+6
+R068,5,4,4,5,5,4,5,3,5,4,5,3,3,3,4,3,2,1,3,1,3,1,2,3,3,3,2,2,Male,18-24 years,Bachelor's Student,American International University-Bangladesh,CSE ,Good,Yes,2026/11/24 7:17:04 PM GMT+6
+R069,4,1,2,3,1,4,1,2,4,4,3,5,5,4,4,4,3,2,4,5,3,3,4,4,2,4,3,3,Male,18-24 years,Bachelor's Student,Daffodil international University ,BRE,Good,Yes,2026/11/24 7:30:30 PM GMT+6
+R070,3,3,2,4,5,4,2,4,3,3,5,2,3,1,2,2,3,1,2,3,3,4,5,5,5,5,4,4,Female,25-34 years,Bachelor's Student,DIU,CSE,Good,Yes,2026/11/24 7:36:16 PM GMT+6
+R071,4,5,4,5,4,5,4,4,5,4,5,4,5,4,5,4,4,4,4,4,4,5,5,5,4,4,4,4,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,2026/11/24 7:41:03 PM GMT+6
+R072,3,4,3,2,3,3,3,2,3,3,1,3,4,4,4,3,3,4,3,4,3,3,2,1,4,1,2,2,Male,18-24 years,Bachelor's Student,DIU,CSE,Good,Yes,2026/11/24 7:41:10 PM GMT+6
+R073,1,2,1,2,2,3,2,5,3,4,4,1,3,1,2,1,3,2,4,3,2,2,2,2,3,4,4,2,Female,25-34 years,Bachelor's Student,DIU,CSE,Good,Yes,2026/11/24 7:44:01 PM GMT+6
+R074,4,4,4,4,4,5,4,5,5,3,4,1,2,3,4,5,2,3,2,5,3,5,5,5,5,4,5,5,Male,18-24 years,Bachelor's Student,UIU,SWE,High,Yes,2026/11/24 7:48:27 PM GMT+6
+R075,4,3,2,3,3,3,4,4,3,3,3,3,3,3,3,3,3,3,3,4,4,3,3,3,3,3,3,3,Male,25-34 years,Bachelor's Student,Daffodil International university ,SWE,Good,Yes,2026/11/24 7:48:27 PM GMT+6
+R076,1,2,2,1,3,2,2,2,2,3,3,4,4,5,4,3,1,2,3,5,3,3,4,2,5,4,4,3,Male,25-34 years,Bachelor's Student,DIU,CSE,High,Yes,2026/11/24 7:53:14 PM GMT+6
+R077,4,4,5,4,5,4,4,4,4,5,4,5,4,5,5,5,2,2,3,1,4,2,2,2,2,2,2,2,Male,18-24 years,Bachelor's Student,DIU,SWE,High,Yes,2026/11/24 7:53:19 PM GMT+6
+R078,3,2,2,3,3,4,2,3,3,4,4,2,2,2,2,3,2,2,3,1,3,2,2,2,2,1,2,4,Female,25-34 years,Master's Student,DIU,PUBLIC HEALTH,Good,Yes,2026/11/24 7:57:27 PM GMT+6
+R079,4,4,3,4,5,5,2,2,2,2,4,5,5,4,5,4,5,5,5,3,3,5,4,5,5,4,4,5,Female,18-24 years,Bachelor's Student,DIU,CSE,Good,Yes,2026/11/24 8:00:01 PM GMT+6
+R080,4,5,4,4,5,5,5,5,4,5,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,Female,18-24 years,Bachelor's Student,DIU,CSE,Good,Yes,2026/11/24 8:04:47 PM GMT+6
+R081,1,2,1,3,1,2,2,2,1,2,2,3,3,5,4,5,4,3,3,3,3,2,2,3,2,5,3,4,Female,18-24 years,Bachelor's Student,Daffodil international University ,DEPARTMENT OF REAL ESTATE ,Low,Yes,2026/11/24 8:13:21 PM GMT+6
+R082,4,4,4,4,4,4,4,3,3,4,3,2,5,4,4,4,2,3,3,3,4,4,4,4,4,4,4,3,Male,18-24 years,Bachelor's Student,Dhaka university ,BSC IN NURSING ,Good,Yes,2026/11/24 8:13:33 PM GMT+6
+R083,5,4,4,3,3,3,5,4,5,4,3,3,3,3,3,2,3,3,3,3,3,3,3,3,3,4,4,4,Female,18-24 years,Bachelor's Student,Kpj nursing college ,BSC IN NURSING ,Good,Yes,2026/11/24 8:22:18 PM GMT+6
+R084,5,4,3,4,5,4,4,3,4,5,4,5,4,4,4,5,5,5,5,5,4,5,5,5,3,4,4,5,Female,18-24 years,Bachelor's Student,Daffodil international university ,REAL ESTATE ,High,Yes,2026/11/24 8:25:05 PM GMT+6
+R085,4,4,4,4,4,5,4,4,3,4,3,4,3,4,3,4,4,3,4,3,4,4,3,3,4,4,3,4,Female,18-24 years,Bachelor's Student,Kpj Nursing College ,BSC IN NURSING ,Good,Yes,2026/11/24 8:31:39 PM GMT+6
+R086,5,4,4,5,5,4,5,5,4,4,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,Female,18-24 years,Bachelor's Student,DIU,SWE,Good,Yes,2026/11/24 8:32:28 PM GMT+6
+R087,4,3,4,3,3,5,5,4,5,5,5,2,3,3,4,1,1,2,2,1,5,4,3,3,5,4,3,4,Male,25-34 years,Master's Student,DIU,CSE,High,Yes,2026/11/24 8:32:30 PM GMT+6
+R088,4,4,4,4,4,4,4,3,4,2,4,4,4,4,4,4,3,3,3,3,4,4,4,4,4,4,4,4,Female,18-24 years,Bachelor's Student,KPJ Nursing College ,BSC IN NURSING ,Good,Yes,2026/11/24 8:34:15 PM GMT+6
+R089,1,1,3,2,2,2,5,3,5,4,3,3,4,2,4,2,3,3,4,4,3,4,2,3,2,4,2,3,Female,18-24 years,Bachelor's Student,DIU,SWE,High,Yes,2026/11/24 8:40:12 PM GMT+6
+R090,4,4,5,4,5,4,5,4,4,5,5,4,4,5,5,4,4,4,5,4,4,4,3,4,4,4,4,4,Male,18-24 years,Bachelor's Student,DIU,CSE,Good,Yes,2026/11/24 8:42:04 PM GMT+6
+R091,4,4,4,5,4,4,4,4,4,5,5,4,5,4,5,4,4,4,4,4,4,4,5,4,5,4,4,5,Male,25-34 years,Bachelor's Student,DIU,CIS,Good,Yes,2026/11/24 8:44:11 PM GMT+6
+R092,4,5,5,3,5,4,5,2,2,3,2,2,3,4,2,4,2,4,5,3,5,5,3,4,2,2,2,3,Male,25-34 years,Bachelor's Student,UIU,CSE,Good,Yes,2026/11/24 8:45:48 PM GMT+6
+R093,3,4,1,3,3,3,3,2,2,3,3,5,5,5,5,4,5,5,4,5,4,4,4,3,2,5,5,5,Female,18-24 years,Bachelor's Student,Kpj nursing college,BSC IN NURSING,Good,Yes,2026/11/24 8:47:54 PM GMT+6
+R094,2,3,3,3,3,5,1,1,1,1,1,3,2,2,2,3,3,3,4,1,2,2,1,2,2,2,3,1,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,2026/11/24 9:06:04 PM GMT+6
+R095,5,5,4,4,4,4,4,4,4,4,5,4,4,3,4,4,5,5,4,4,4,4,4,4,4,3,4,4,Male,18-24 years,Bachelor's Student,Dhaka University ,NFE,Good,Yes,2026/11/24 9:07:43 PM GMT+6
+R096,5,5,5,5,5,5,5,5,5,5,4,5,5,5,5,5,4,5,5,5,5,4,5,5,5,4,5,4,Male,25-34 years,Bachelor's Student,DIU,CAE,High,Yes,2026/11/24 9:30:54 PM GMT+6
+R097,4,4,4,5,4,3,3,4,4,4,3,4,5,5,4,5,5,4,4,4,4,5,5,5,5,4,5,4,Male,18-24 years,Bachelor's Student,UIU,CIS,Good,Yes,2026/11/24 9:32:26 PM GMT+6
+R098,4,4,5,4,4,5,5,5,4,4,5,4,4,4,5,4,4,5,4,5,4,4,5,4,5,5,4,5,Male,18-24 years,Bachelor's Student,DIU,CSE,High,Yes,2026/11/24 9:34:10 PM GMT+6
+R099,4,2,3,4,4,4,5,5,5,5,5,3,2,2,2,1,3,2,3,4,5,5,5,5,5,5,5,4,Male,18-24 years,Bachelor's Student,DIU,CSE,High,Yes,2026/11/24 9:36:54 PM GMT+6
+R100,2,4,5,4,4,5,4,5,5,5,5,3,4,3,3,4,4,2,2,2,1,4,1,3,3,2,4,4,Male,18-24 years,Bachelor's Student,Daffodil international University ,CSE ,Good,Yes,2026/11/24 9:53:30 PM GMT+6
+R101,4,5,4,4,4,5,4,4,4,4,4,4,4,3,4,5,3,3,5,5,2,2,3,3,5,5,5,5,Male,18-24 years,Bachelor's Student,Daffodil international University ,BRE,Low,Yes,2026/11/24 10:07:41 PM GMT+6
+R102,4,5,4,5,4,4,4,4,5,4,5,5,4,4,5,5,4,4,5,4,5,4,4,5,4,4,5,4,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,2026/11/24 10:19:08 PM GMT+6
+R103,4,4,4,4,4,4,4,4,3,4,4,2,2,2,2,2,4,2,2,4,4,4,4,3,4,4,4,4,Male,35-44 years,University Teacher,Daffodil international university ,SOFTWARE DEPARTMENT,Good,Yes,2026/11/24 10:38:15 PM GMT+6
+R104,4,3,3,4,4,2,4,2,3,4,3,2,1,1,1,1,1,2,1,1,4,3,4,4,1,5,4,3,Male,18-24 years,Bachelor's Student,JU,BBA,Good,Yes,2026/11/24 10:38:40 PM GMT+6
+R105,4,5,4,5,5,4,4,4,5,5,4,4,4,5,5,4,4,5,4,4,4,4,5,5,4,4,4,5,Male,18-24 years,Bachelor's Student,DIU,CSE,Low,Yes,2026/11/24 10:41:35 PM GMT+6
+R106,5,5,5,5,5,5,5,5,5,5,5,5,5,4,5,5,4,4,4,5,5,5,5,5,5,3,4,5,Male,18-24 years,Bachelor's Student,DIU,SWE,Low,Yes,2026/11/24 10:43:59 PM GMT+6
+R107,4,4,4,3,4,4,4,4,3,4,5,3,4,5,4,4,3,2,3,3,4,4,4,4,4,4,4,2,Male,18-24 years,Bachelor's Student,DIU,CSE,Low,Yes,2026/11/24 10:46:01 PM GMT+6
+R108,5,5,4,5,4,5,3,2,4,4,3,2,4,1,3,1,2,1,3,3,2,3,2,3,1,3,1,2,Female,18-24 years,Bachelor's Student,UAP,CSE,Good,Yes,2026/11/24 10:47:56 PM GMT+6
+R109,1,1,1,2,1,1,2,1,1,3,1,4,4,4,3,4,2,4,4,4,3,4,3,4,2,5,4,4,Female,25-34 years,Master's Student,UAP,MHR,Good,Yes,2026/11/24 10:50:41 PM GMT+6
+R110,4,3,5,4,2,4,1,3,3,2,3,2,2,2,3,4,3,1,3,2,3,3,4,4,3,5,3,5,Female,18-24 years,Bachelor's Student,IUBAT,CSE,Good,Yes,2026/11/24 11:16:41 PM GMT+6
+R111,4,4,5,3,2,2,2,1,2,2,1,2,3,4,2,2,2,3,3,1,4,4,2,3,2,3,4,3,Male,18-24 years,Bachelor's Student,AIUB,CSE,High,Yes,2026/11/24 11:17:11 PM GMT+6
+R112,3,3,3,3,3,2,1,1,1,1,1,2,3,4,2,5,2,1,2,1,4,4,3,2,3,4,2,3,Male,25-34 years,Master's Student,mbstu,CSE,Good,Yes,2026/11/25 12:02:23 AM GMT+6
+R113,3,4,5,4,3,4,3,1,3,2,1,4,3,3,3,1,2,4,3,4,5,3,4,3,5,4,5,4,Female,18-24 years,Bachelor's Student,IUBAT,CSE,High,Yes,2026/11/25 12:44:49 AM GMT+6
+R114,4,5,4,5,4,3,4,2,5,3,4,3,2,2,4,4,4,5,4,5,3,3,4,4,3,3,2,5,Male,25-34 years,Bachelor's Student,Khulna University ,URP,High,Yes,2026/11/25 3:13:18 AM GMT+6
+R115,2,2,2,1,2,3,2,2,1,3,3,3,5,3,5,5,4,3,3,5,5,5,5,5,5,5,5,5,Male,25-34 years,Bachelor's Student,Khulna University ,ECE,High,Yes,2026/11/25 3:15:06 AM GMT+6
+R116,5,5,5,5,2,2,4,5,4,5,5,5,4,3,3,3,3,4,4,4,4,4,5,3,3,3,3,4,Female,18-24 years,Bachelor's Student,Khulna University ,CSE,High,Yes,2026/11/25 3:16:29 AM GMT+6
+R117,3,2,3,3,4,4,5,4,4,3,5,3,2,3,2,3,1,3,2,3,4,2,5,5,4,3,5,5,Female,25-34 years,Bachelor's Student,Khulna University ,ARCHITECTURE ,High,Yes,2026/11/25 3:18:12 AM GMT+6
+R118,4,4,4,4,4,4,5,3,3,3,4,3,3,3,2,2,2,2,1,2,4,4,4,4,4,3,4,3,Male,18-24 years,Bachelor's Student,Khulna University ,CSE,High,Yes,2026/11/25 3:19:36 AM GMT+6
+R119,2,3,2,2,3,2,2,1,2,3,4,4,2,3,3,5,3,1,2,1,3,5,4,4,5,2,3,1,Male,25-34 years,Bachelor's Student,Khulna University ,MATHMATICS,Good,Yes,2026/11/25 3:21:18 AM GMT+6
+R120,1,3,1,2,2,2,2,1,3,3,3,2,1,2,3,3,3,3,3,3,2,1,1,2,1,1,1,3,Male,18-24 years,Bachelor's Student,Dhaka University ,ROBOTICS,Good,Yes,2026/11/25 3:55:55 AM GMT+6
+R121,2,3,4,3,2,1,4,3,3,5,2,4,4,4,3,4,5,4,5,4,3,3,4,4,5,3,3,3,Female,18-24 years,Bachelor's Student,North South University ,ENVIRONMENTAL SCIENCE ,Good,Yes,2026/11/25 3:58:07 AM GMT+6
+R122,2,4,4,4,4,3,2,2,3,1,3,1,2,1,1,1,3,3,4,1,4,2,3,5,4,3,4,1,Female,18-24 years,Bachelor's Student,BUP,FINANCE ,Low,Yes,2026/11/25 4:00:19 AM GMT+6
+R123,2,4,4,3,3,3,4,5,5,5,5,1,2,2,2,1,2,1,3,1,3,2,3,3,5,4,4,1,Male,18-24 years,Bachelor's Student,SUST,CIVIL ,Low,Yes,2026/11/25 4:02:21 AM GMT+6
+R124,3,4,5,5,4,4,3,5,4,5,5,3,1,2,3,1,5,4,5,5,4,4,4,4,3,5,4,5,Female,25-34 years,University Teacher,North South University ,BBA,Low,Yes,2026/11/25 4:07:02 AM GMT+6
+R125,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,3,4,4,4,4,4,4,3,4,3,Male,18-24 years,Bachelor's Student,Rajshahi University,PHYSICS,Good,Yes,2026/11/25 4:07:31 AM GMT+6
+R126,3,3,2,3,2,4,2,4,3,5,3,3,4,3,3,1,3,3,2,3,3,3,3,3,2,4,5,4,Male,18-24 years,Bachelor's Student,BUP,DEVELOPMENT STUDIES,Low,Yes,2026/11/25 4:08:59 AM GMT+6
+R127,2,3,3,4,2,5,4,4,3,4,4,2,2,2,3,2,3,3,5,3,3,5,4,4,5,5,5,4,Female,18-24 years,Bachelor's Student,Rajshahi University ,PHARMACY,Good,Yes,2026/11/25 4:09:28 AM GMT+6
+R128,3,4,4,5,4,4,4,1,1,2,2,4,5,3,4,4,5,5,4,4,3,3,3,4,3,4,3,2,Male,18-24 years,Bachelor's Student,CUET,URBAN AND REGIONAL PLANNING ,High,Yes,2026/11/25 4:10:35 AM GMT+6
+R129,4,5,3,5,5,4,5,4,5,5,5,3,3,2,2,1,4,4,4,5,5,5,5,4,5,5,2,3,Male,25-34 years,Master's Student,BUET,CSE,Good,Yes,2026/11/25 4:11:03 AM GMT+6
+R130,5,5,5,4,5,5,3,3,4,3,4,3,1,4,1,3,2,3,2,4,3,3,5,4,3,2,4,3,Male,18-24 years,Bachelor's Student,DU,CHEMISTRY,Good,Yes,2026/11/25 9:20:34 AM GMT+6
+R131,2,3,2,3,4,2,3,3,5,5,5,2,2,1,3,2,5,4,5,5,2,2,3,2,1,3,1,1,Female,18-24 years,Bachelor's Student,KPJ Nursing College ,NURSING ,High,Yes,2026/11/25 9:22:15 AM GMT+6
+R132,3,4,3,4,4,4,5,4,4,2,3,4,4,4,4,4,2,2,2,2,2,2,2,2,3,3,2,4,Male,25-34 years,Bachelor's Student,DU,ICT,Good,Yes,2026/11/25 9:38:58 AM GMT+6
+R133,2,3,4,1,4,3,4,3,3,2,2,2,3,3,2,2,5,5,4,3,3,4,3,3,4,3,4,3,Male,25-34 years,Bachelor's Student,Dhaka University ,ICT,Good,Yes,2026/11/25 9:43:58 AM GMT+6
+R134,3,3,1,3,3,5,2,2,3,2,5,4,2,4,3,4,4,2,3,1,3,1,3,1,1,3,4,4,Female,25-34 years,Bachelor's Student,Dhaka University ,CSE,High,Yes,2026/11/25 9:45:48 AM GMT+6
+R135,5,4,4,4,4,4,5,3,3,4,2,2,2,1,2,4,4,5,4,4,5,5,4,5,4,5,5,4,Male,18-24 years,Bachelor's Student,KPJ nursing College ,BSC IN NURSING ,Good,Yes,2026/11/25 10:08:02 AM GMT+6
+R136,2,3,3,3,4,3,3,4,2,4,3,4,3,4,5,4,3,2,2,4,1,3,4,3,4,4,5,3,Male,18-24 years,Bachelor's Student,Kpj nursing college , Department of Nursing,High,Yes,2026/11/25 10:08:43 AM GMT+6
+R137,2,1,1,2,3,2,2,3,2,2,3,2,1,2,1,4,1,3,3,3,2,3,3,3,4,3,4,4,Male,25-34 years,Master's Student,DHAKA UNIVERSITY,ICT,Good,Yes,2026/11/25 11:08:04 AM GMT+6
+R138,4,2,2,3,4,4,3,1,2,2,2,3,2,1,3,2,5,4,3,5,2,3,2,2,2,3,1,2,Male,18-24 years,Bachelor's Student,RU,EEE,Good,Yes,2026/11/25 12:46:04 PM GMT+6
+R139,4,5,4,3,3,5,5,5,5,5,5,2,2,2,3,4,3,1,3,2,5,5,4,4,3,4,3,4,Male,18-24 years,Bachelor's Student,KPJ Nursing College ,NURSING ,High,Yes,2026/11/25 3:02:07 PM GMT+6
+R140,3,2,2,3,2,1,2,2,2,1,1,4,4,4,4,4,5,5,4,5,1,3,4,2,3,1,2,1,Male,18-24 years,Bachelor's Student,Jamalpur Textile Engineering College ,FABRIC ENGINEERING ,Good,Yes,2026/11/26 6:39:41 AM GMT+6
+R141,1,1,2,2,3,2,3,2,2,3,4,3,3,2,4,5,3,5,3,5,4,5,4,4,3,4,5,5,Male,25-34 years,University Teacher,UIU,BBA,Good,Yes,2026/11/26 10:53:57 AM GMT+6
+R142,2,2,4,2,2,1,4,3,4,4,2,4,4,4,4,4,2,1,1,1,3,1,1,1,1,2,2,2,Male,18-24 years,Bachelor's Student,DIU,CSE,High,Yes,2026/11/26 11:02:16 AM GMT+6
+R143,5,4,5,4,4,4,4,5,4,4,4,4,4,5,5,4,4,5,5,5,5,5,4,5,5,5,4,5,Male,18-24 years,Bachelor's Student,DIU,CSE,High,Yes,2026/11/26 11:03:47 AM GMT+6
+R144,5,5,5,5,5,5,3,5,5,5,4,1,1,1,2,2,3,3,2,2,4,3,2,2,3,3,4,4,Male,25-34 years,University Teacher,DIU,CSE,High,Yes,2026/11/26 11:05:43 AM GMT+6
+R145,4,4,5,4,5,4,5,4,4,4,4,4,4,4,4,4,5,5,5,5,4,4,4,4,4,4,4,3,Male,18-24 years,Bachelor's Student,DIU,CSE,Good,Yes,2026/11/26 11:09:23 AM GMT+6
+R146,2,2,2,3,2,3,4,4,3,2,3,4,5,5,4,3,3,4,3,2,3,4,4,1,2,4,3,3,Female,18-24 years,Bachelor's Student,DIU,CSE,High,Yes,2026/11/26 11:10:38 AM GMT+6
+R147,3,1,2,1,3,1,1,2,2,1,1,1,2,1,3,1,3,4,4,4,2,1,2,1,2,2,2,1,Female,18-24 years,Bachelor's Student,Daffodil internation university,SWE,High,Yes,2026/11/26 11:12:06 AM GMT+6
+R148,2,4,3,3,4,3,3,2,3,3,3,3,4,4,4,5,3,3,3,3,1,3,2,1,3,1,2,2,Female,25-34 years,Bachelor's Student,DIU,SWE,Good,Yes,2026/11/26 11:13:25 AM GMT+6
+R149,5,4,4,4,4,3,3,4,3,4,3,2,5,4,3,5,3,1,3,1,2,4,2,5,3,4,2,4,Female,25-34 years,University Teacher,UIU,CSE,Good,Yes,2026/11/26 11:14:56 AM GMT+6
+R150,3,3,3,4,4,2,4,3,5,4,3,5,2,3,2,2,5,4,3,3,3,4,2,4,3,2,3,3,Male,35-44 years,University Teacher,UIU,CSE,High,Yes,2026/11/26 11:47:45 AM GMT+6
+R151,5,5,5,5,4,4,5,5,2,4,4,4,4,4,4,4,2,2,2,2,2,2,5,5,5,5,5,4,Male,18-24 years,Bachelor's Student,BRAC,CSE,Good,Yes,2026/11/26 11:49:05 AM GMT+6
+R152,5,4,4,5,3,3,2,2,5,3,2,2,1,1,2,3,3,2,3,1,4,3,3,4,4,3,3,1,Female,25-34 years,Bachelor's Student,DIU,CSE,Good,Yes,2026/11/26 11:50:26 AM GMT+6
+R153,3,3,4,3,3,4,3,4,4,4,3,3,4,4,3,3,3,4,4,4,3,3,4,4,4,2,3,4,Male,18-24 years,Bachelor's Student,DIU,SWE,Good,Yes,2026/11/26 11:51:45 AM GMT+6
+R154,4,5,4,4,5,5,5,5,5,5,3,2,4,3,3,3,5,5,3,4,4,3,2,2,3,2,2,2,Female,18-24 years,Bachelor's Student,JU,BBA,Good,Yes,2026/11/26 11:57:18 AM GMT+6
+R155,5,5,4,4,4,4,1,2,4,3,2,5,5,5,5,4,3,3,3,4,5,5,5,5,5,4,4,2,Female,25-34 years,Bachelor's Student,JU,BBA,High,Yes,2026/11/26 11:58:29 AM GMT+6
+R156,1,1,2,2,1,1,1,4,3,3,2,3,2,4,2,4,5,4,3,3,2,1,1,1,1,1,1,2,Female,18-24 years,Bachelor's Student,Daffodil international university,SWE,Good,Yes,2026/11/26 12:00:17 PM GMT+6
+R157,2,1,2,1,1,2,4,4,4,3,3,1,2,1,1,1,3,3,2,1,5,5,3,5,2,2,2,2,Male,35-44 years,University Teacher,DIU,CSE,Good,Yes,2026/11/26 12:01:48 PM GMT+6
+R158,3,4,4,4,5,4,5,4,4,4,4,5,4,4,4,5,4,5,4,4,4,5,5,5,4,4,4,5,Male,35-44 years,University Teacher,Daffoodil international university,COMPUTER SCIENCE,Good,Yes,2026/11/26 12:03:44 PM GMT+6
+R159,4,4,4,4,4,4,3,3,4,5,5,2,2,2,2,4,3,3,3,3,4,3,4,4,4,5,5,5,Female,35-44 years,University Teacher,daffodil international university,SWE,Good,Yes,2026/11/26 12:05:26 PM GMT+6
+R160,3,3,2,2,2,4,4,4,3,1,5,4,4,5,4,5,5,4,3,4,4,4,5,5,5,4,4,5,Female,18-24 years,Bachelor's Student,Khulna University ,STATISTICS ,Good,Yes,2026/11/26 7:11:14 PM GMT+6
+R161,3,4,3,2,2,3,2,3,2,3,3,4,4,5,4,5,3,2,3,4,3,2,4,5,2,3,2,3,Female,25-34 years,Bachelor's Student,Daffodil international University ,SWE,Low,Yes,2026/11/26 9:09:40 PM GMT+6
+R162,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,2,2,4,4,4,4,4,4,2,4,Male,18-24 years,Bachelor's Student,Diu,SWE,Low,Yes,2026/11/26 9:52:11 PM GMT+6
+R163,4,4,4,3,4,5,4,3,4,3,4,2,4,5,5,5,2,1,2,2,4,4,4,4,4,5,5,5,Female,25-34 years,Bachelor's Student,DIU,CSE,High,Yes,2026/11/26 10:06:29 PM GMT+6
+R164,5,3,4,3,3,4,5,5,5,5,4,3,4,3,3,3,2,1,2,3,2,2,1,3,2,2,2,3,Male,18-24 years,Bachelor's Student,Daffodil international University ,CSE,High,Yes,2026/11/26 10:15:34 PM GMT+6
+R165,2,2,2,2,2,2,2,1,1,3,2,3,1,2,4,2,2,3,4,4,2,2,2,2,2,3,3,3,Male,18-24 years,University Teacher,UIU,SWE,Low,Yes,2026/11/26 10:43:37 PM GMT+6
+R166,1,2,2,4,3,2,1,3,2,2,3,2,2,3,2,3,3,4,3,3,1,1,2,1,2,1,1,1,Female,18-24 years,Bachelor's Student,UIU,CSE,Good,Yes,2026/11/26 10:53:10 PM GMT+6
+R167,4,4,4,4,4,3,3,4,3,4,3,3,4,4,5,5,3,3,1,1,4,3,3,4,4,2,4,2,Male,18-24 years,Bachelor's Student,JU,SWE,Good,Yes,2026/11/27 12:21:23 AM GMT+6
+R168,3,3,3,3,5,3,4,3,3,2,4,1,3,1,2,3,4,5,4,4,2,1,1,1,1,1,1,1,Male,18-24 years,Bachelor's Student,AUST,CSE,Low,Yes,2026/11/27 2:46:20 AM GMT+6
+R169,4,5,4,4,5,5,4,4,5,4,4,4,4,5,5,4,4,4,4,5,5,4,4,5,4,4,5,5,Male,18-24 years,Bachelor's Student,AUST,CSE,Good,Yes,2026/11/27 2:50:10 AM GMT+6
+R170,3,4,3,5,5,5,1,4,3,3,3,3,4,4,3,3,3,2,2,3,4,4,4,4,4,4,4,4,Male,25-34 years,Bachelor's Student,AUST,CSE,Good,Yes,2026/11/27 2:53:04 AM GMT+6
+R171,3,4,4,4,3,4,2,3,5,4,5,5,5,4,4,5,2,2,2,2,2,4,3,3,3,3,2,2,Female,25-34 years,Bachelor's Student,AIUB,BBA,Good,Yes,2026/11/27 11:41:01 AM GMT+6
+R172,4,5,4,5,5,4,5,4,4,5,4,5,4,2,4,5,4,4,4,4,4,4,4,5,5,4,4,5,Male,18-24 years,Bachelor's Student,AIUB,CSE,Good,Yes,2026/11/27 11:50:10 AM GMT+6
+R173,2,1,2,3,1,2,4,4,3,3,1,3,4,3,4,3,1,1,2,2,3,3,4,2,5,2,4,3,Male,18-24 years,Bachelor's Student,UIU,CSE,Good,Yes,2026/11/27 4:11:39 PM GMT+6
+R174,2,3,2,2,4,4,3,3,2,3,4,4,3,4,5,4,2,2,3,3,2,4,2,2,2,3,1,1,Male,25-34 years,Bachelor's Student,UIU,CSE,High,Yes,2026/11/27 4:21:14 PM GMT+6
+R175,5,4,3,5,5,5,5,4,5,5,5,3,4,3,3,3,4,5,5,5,2,1,2,3,2,4,2,2,Male,18-24 years,Bachelor's Student,UIU,CSE,Good,Yes,2026/11/27 4:29:41 PM GMT+6
+R176,3,5,4,3,3,4,3,4,2,4,2,2,2,1,2,2,5,5,5,5,2,1,2,4,1,2,2,3,Male,18-24 years,Bachelor's Student,DU,ICT,High,Yes,2026/11/27 4:33:32 PM GMT+6
+R177,5,5,5,5,5,5,5,5,4,5,5,3,4,3,3,3,2,3,2,4,5,5,5,5,5,4,5,4,Male,25-34 years,Bachelor's Student,DU,CSE,Good,Yes,2026/11/27 4:40:18 PM GMT+6
+R178,3,4,4,5,4,4,3,5,4,4,2,2,4,3,2,1,5,4,3,5,4,5,4,3,4,3,2,2,Male,18-24 years,Bachelor's Student,DU,CSE,Good,Yes,2026/11/27 4:46:25 PM GMT+6
+R179,3,2,1,2,3,1,1,2,3,3,2,4,4,5,4,3,1,1,3,2,2,3,2,3,1,3,2,2,Male,25-34 years,Bachelor's Student,AUST,SWE,Low,Yes,2026/11/27 4:51:20 PM GMT+6
+R180,4,4,4,4,4,4,4,4,4,4,4,3,4,2,3,3,3,3,4,4,4,4,4,3,4,3,5,2,Female,25-34 years,University Teacher,CCN,CSE,High,Yes,2026/11/27 4:55:42 PM GMT+6
+R181,2,3,3,2,4,4,5,4,2,3,5,3,4,3,4,4,2,4,2,3,3,3,3,3,4,4,5,3,Male,18-24 years,Bachelor's Student,CCN,CSE,High,Yes,2026/11/27 6:13:14 PM GMT+6
+R182,4,3,3,2,4,2,4,3,3,4,3,5,5,4,5,4,3,4,2,3,3,3,4,4,4,2,2,3,Male,18-24 years,Bachelor's Student,CCN,CSE,High,Yes,2026/11/27 6:16:30 PM GMT+6
+R183,5,5,5,5,4,5,5,4,5,5,5,3,2,4,5,5,5,3,4,4,4,4,4,4,5,4,4,3,Female,18-24 years,Bachelor's Student,CCN,CSE,High,Yes,2026/11/27 6:20:00 PM GMT+6
+R184,4,4,5,4,4,3,5,5,1,5,5,1,1,5,1,5,1,1,1,5,5,5,5,5,5,5,5,5,Male,25-34 years,University Teacher,CCN,BBA,High,Yes,2026/11/27 6:24:50 PM GMT+6
+R185,4,4,4,4,4,4,4,4,4,2,4,4,4,4,4,4,4,4,4,2,2,4,4,4,4,4,4,4,Female,25-34 years,Bachelor's Student,CoU,LAW,High,Yes,2026/11/27 6:28:09 PM GMT+6
+R186,5,4,3,3,4,4,5,4,3,4,4,3,3,3,4,3,3,3,3,3,4,4,5,4,5,3,4,1,Female,18-24 years,Bachelor's Student,CoU,LAW,High,Yes,2026/11/27 6:31:15 PM GMT+6
+R187,5,4,3,5,3,4,2,2,3,2,4,1,1,1,1,2,2,2,4,2,4,3,3,5,3,2,2,2,Male,25-34 years,Bachelor's Student,CoU,CSE,High,Yes,2026/11/27 6:34:21 PM GMT+6
+R188,3,2,2,2,3,3,5,2,3,3,2,1,2,2,2,1,3,4,3,3,3,3,4,3,3,3,3,3,Male,18-24 years,Bachelor's Student,CCN,BBA,High,Yes,2026/11/27 6:37:54 PM GMT+6
+R189,5,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,3,3,3,5,5,5,5,5,5,5,5,Male,25-34 years,Master's Student,DU,PHYSICS ,Good,Yes,2026/11/27 6:40:13 PM GMT+6
+R190,4,5,5,4,4,5,4,4,4,4,5,5,5,5,4,4,4,2,4,2,4,4,5,4,4,4,4,4,Male,18-24 years,Bachelor's Student,CCN,BBA,High,Yes,2026/11/27 6:41:29 PM GMT+6
+R191,4,3,5,3,2,4,2,3,3,4,2,4,3,3,3,3,3,3,4,2,3,4,1,3,2,2,1,2,Female,25-34 years,Master's Student,DU,PHYSICS ,Good,Yes,2026/11/27 6:43:13 PM GMT+6
+R192,4,4,4,3,4,2,5,4,4,4,5,3,4,4,4,4,2,2,2,3,5,4,5,4,4,5,4,5,Male,18-24 years,Bachelor's Student,CCN,CSE,High,Yes,2026/11/27 6:44:47 PM GMT+6
+R193,4,3,5,3,4,4,4,3,4,3,3,2,1,3,2,4,4,3,3,2,3,2,1,3,2,1,4,4,Male,25-34 years,Bachelor's Student,DU,CSE,Good,Yes,2026/11/27 6:51:29 PM GMT+6
+R194,3,3,5,4,3,3,4,3,4,4,5,4,2,4,3,3,1,1,1,2,3,5,3,3,1,3,1,1,Male,18-24 years,Bachelor's Student,NSU,CSE,High,Yes,2026/11/27 6:55:26 PM GMT+6
+R195,4,4,4,4,4,4,2,4,4,4,4,4,4,2,4,4,1,1,1,5,3,4,4,2,4,4,4,2,Male,18-24 years,Bachelor's Student,BAIUST,CSE,High,Yes,2026/11/27 6:56:24 PM GMT+6
+R196,3,2,2,3,2,2,3,3,2,2,1,4,2,4,4,3,1,3,5,3,5,5,4,5,5,2,2,3,Male,25-34 years,Bachelor's Student,NSU,CSE,Good,Yes,2026/11/27 6:58:28 PM GMT+6
+R197,4,4,4,4,4,4,4,4,4,4,4,3,4,4,4,4,3,3,3,3,4,4,4,4,4,4,4,4,Male,18-24 years,Bachelor's Student,BAIUST,CSE,High,Yes,2026/11/27 6:59:42 PM GMT+6
+R198,4,4,5,4,2,2,3,3,2,1,3,4,5,5,4,3,2,3,3,1,5,4,3,5,3,3,3,2,Male,18-24 years,Bachelor's Student,NSU,CSE,Good,Yes,2026/11/27 7:01:44 PM GMT+6
+R199,5,4,5,5,4,4,5,5,5,3,5,5,2,4,4,5,5,5,5,5,5,5,5,5,5,4,5,5,Male,18-24 years,Bachelor's Student,BAIUST,CSE,High,Yes,2026/11/27 7:05:35 PM GMT+6
+R200,5,5,5,5,5,5,5,5,5,5,5,5,5,4,5,5,5,5,4,5,5,5,5,5,5,5,5,5,Female,18-24 years,Bachelor's Student,BAIUST,LAW,High,Yes,2026/11/27 7:09:27 PM GMT+6
+R201,4,1,1,1,3,2,3,1,1,1,2,2,2,3,2,2,2,5,3,2,3,1,2,2,2,1,3,1,Male,18-24 years,Bachelor's Student,ULAB,CSE,Good,Yes,2026/11/27 7:12:03 PM GMT+6
+R202,4,2,4,4,5,1,2,2,2,1,2,5,5,5,4,5,3,3,3,3,3,4,4,5,3,4,4,5,Male,18-24 years,Bachelor's Student,ULAB,CSE,Good,Yes,2026/11/27 7:16:57 PM GMT+6
+R203,4,5,4,4,4,4,4,4,4,4,4,4,4,4,5,4,4,4,4,4,4,4,4,5,4,4,3,4,Female,18-24 years,Bachelor's Student,BAIUST,LAW,High,Yes,2026/11/27 7:19:02 PM GMT+6
+R204,3,2,3,2,2,1,2,1,4,3,3,1,2,3,2,3,1,3,3,3,2,1,4,3,2,1,2,1,Male,25-34 years,Bachelor's Student,Dhaka University ,IER,High,Yes,2026/11/27 7:20:01 PM GMT+6
+R205,5,5,5,2,3,1,3,1,2,1,2,3,4,5,5,3,2,3,2,2,2,1,1,1,2,1,1,2,Male,18-24 years,Bachelor's Student,RU,EEE,Good,Yes,2026/11/27 7:21:53 PM GMT+6
+R206,4,4,4,4,5,5,4,3,3,4,4,2,3,3,3,4,1,2,3,3,2,1,3,3,1,1,1,1,Male,18-24 years,Bachelor's Student,NSU,CSE,Good,Yes,2026/11/27 7:21:59 PM GMT+6
+R207,4,4,5,4,4,5,4,4,5,5,4,4,5,4,4,5,4,5,4,4,4,4,4,5,4,4,4,4,Female,25-34 years,Bachelor's Student,CoU,CSE,High,Yes,2026/11/27 7:23:17 PM GMT+6
+R208,4,4,4,3,4,4,4,4,3,4,5,4,5,5,5,5,2,2,2,2,4,4,5,4,5,5,4,3,Male,18-24 years,Bachelor's Student,NSU,CSE,Good,Yes,2026/11/27 7:24:48 PM GMT+6
+R209,4,4,4,5,4,5,4,5,5,4,5,4,5,5,4,4,4,5,4,5,5,4,5,4,5,4,5,4,Female,35-44 years,University Teacher,AIUB,FBA,Good,Yes,2026/11/27 7:26:17 PM GMT+6
+R210,5,3,4,3,5,4,5,4,3,4,3,4,5,4,2,3,3,3,4,2,3,4,3,3,3,3,3,2,Male,18-24 years,Bachelor's Student,BIRDEM,NURSING,Good,Yes,2026/11/27 7:28:42 PM GMT+6
+R211,4,4,4,4,4,4,4,4,4,2,4,4,4,4,4,2,4,2,2,4,4,2,4,4,2,4,4,4,Male,25-34 years,Bachelor's Student,JU,BBA,Good,Yes,2026/11/27 7:28:54 PM GMT+6
+R212,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,4,4,4,4,4,4,4,4,Female,25-34 years,Master's Student,DU,IT,Good,Yes,2026/11/27 7:30:42 PM GMT+6
+R213,5,5,5,5,5,5,5,5,5,5,5,1,3,1,4,1,3,3,3,3,5,5,5,5,5,5,5,5,Male,18-24 years,Bachelor's Student,NSU,CSE,Good,Yes,2026/11/27 7:30:57 PM GMT+6
+R214,4,4,5,4,4,4,3,4,1,2,2,4,5,5,4,5,3,3,4,2,2,2,2,2,2,2,1,2,Male,18-24 years,Bachelor's Student,CCN,CSE,High,Yes,2026/11/27 7:32:06 PM GMT+6
+R215,5,5,2,3,5,3,5,2,2,2,2,2,1,2,2,1,5,5,5,4,2,1,2,2,2,2,3,1,Male,25-34 years,Master's Student,CU,Political Science,High,Yes,2026/11/27 7:32:51 PM GMT+6
+R216,1,3,2,3,1,1,1,1,1,2,1,2,2,2,3,3,5,4,3,5,2,4,4,2,4,3,3,4,Male,25-34 years,Master's Student,JnU,BBA,Good,Yes,2026/11/27 7:35:13 PM GMT+6
+R217,2,1,2,3,2,3,2,3,4,3,4,5,5,4,5,4,5,5,2,5,5,4,4,2,2,4,4,4,Male,25-34 years,Bachelor's Student,CoU,LAW,High,Yes,2026/11/27 7:35:39 PM GMT+6
+R218,4,3,2,4,3,4,4,5,4,4,4,4,4,4,4,5,4,4,4,5,5,4,5,4,4,4,4,4,Female,25-34 years,Bachelor's Student,ULAB,BBA,Good,Yes,2026/11/27 7:36:00 PM GMT+6
+R219,2,3,1,2,1,3,3,2,3,2,2,1,1,2,3,2,1,3,3,3,5,4,4,5,3,5,4,5,Male,25-34 years,Bachelor's Student,Jahangirnagar University ,APPLIED MATH ,Good,Yes,2026/11/27 7:36:05 PM GMT+6
+R220,3,3,4,3,3,3,2,3,4,4,5,3,2,4,2,2,4,4,3,4,3,3,2,2,2,4,2,5,Female,25-34 years,Master's Student,SUST,SWE,High,Yes,2026/11/27 7:37:24 PM GMT+6
+R221,5,2,3,3,2,3,3,4,3,4,3,4,4,4,5,3,4,3,3,3,5,4,5,3,5,5,5,5,Female,18-24 years,Bachelor's Student,Jagannath University ,APPLIED CHEMISTRY ,Good,Yes,2026/11/27 7:38:51 PM GMT+6
+R222,3,4,4,5,2,4,5,5,5,3,4,1,4,2,3,2,2,3,3,2,3,2,1,3,2,4,2,1,Male,18-24 years,Bachelor's Student,CCN,BBA,High,Yes,2026/11/27 7:38:57 PM GMT+6
+R223,2,3,3,3,3,2,2,3,1,3,1,2,2,1,1,1,1,2,3,4,1,3,2,1,3,1,3,1,Male,35-44 years,Master's Student,MIT,CSE,High,Yes,2026/11/27 7:39:43 PM GMT+6
+R224,3,4,4,3,4,3,5,5,4,5,3,2,2,2,3,2,4,4,3,4,5,4,5,3,4,5,4,3,Male,25-34 years,Bachelor's Student,AIUB,CRIMINOLOGY ,Good,Yes,2026/11/27 7:41:26 PM GMT+6
+R225,3,1,2,1,1,1,2,1,2,1,1,3,2,3,4,1,5,4,4,3,1,1,1,1,1,1,2,1,Female,35-44 years,Master's Student,DU,IBA,Good,Yes,2026/11/27 7:42:07 PM GMT+6
+R226,4,5,4,4,4,4,3,4,5,4,4,4,5,5,4,4,4,5,4,4,4,4,4,4,4,4,5,4,Male,18-24 years,Bachelor's Student,CCN,LAW,High,Yes,2026/11/27 7:42:08 PM GMT+6
+R227,4,3,4,2,4,4,5,5,3,5,5,1,1,1,1,1,4,4,4,3,2,2,1,3,3,3,3,2,Male,18-24 years,Bachelor's Student,BIRDEM Nursing College ,NURSING,Good,Yes,2026/11/27 7:43:22 PM GMT+6
+R228,4,4,5,4,5,5,5,5,5,5,5,4,4,5,5,5,3,1,1,1,4,4,5,5,5,5,5,5,Male,25-34 years,Master's Student,BUET,CSE,Good,Yes,2026/11/27 7:44:12 PM GMT+6
+R229,4,4,3,4,5,3,4,3,3,3,1,3,3,3,3,3,2,2,3,1,3,3,3,2,5,5,5,4,Male,18-24 years,Bachelor's Student,Dhaka University ,ENGLISH,Good,Yes,2026/11/27 7:45:11 PM GMT+6
+R230,3,4,4,3,5,5,3,2,4,2,2,3,4,3,3,4,2,3,4,2,2,2,2,3,2,1,2,4,Female,25-34 years,Master's Student,RUET,EEE,Good,Yes,2026/11/27 7:46:28 PM GMT+6
+R231,4,5,4,3,5,5,5,4,5,3,3,2,3,1,1,1,1,1,1,2,3,2,4,2,3,1,1,1,Male,25-34 years,Bachelor's Student,UAP,PHARMACY,Good,Yes,2026/11/27 7:47:07 PM GMT+6
+R232,4,2,3,5,4,4,3,5,5,5,4,5,3,4,4,5,3,2,4,3,3,3,4,4,2,4,2,4,Male,25-34 years,Bachelor's Student,ULAB,CSE,Good,Yes,2026/11/27 7:48:16 PM GMT+6
+R233,3,3,3,2,2,2,4,4,5,4,2,2,2,2,2,2,5,4,4,2,3,2,2,2,3,3,4,3,Male,25-34 years,Master's Student,BUET,EEE,Good,Yes,2026/11/27 7:48:25 PM GMT+6
+R234,3,2,3,3,5,2,5,4,4,3,4,3,1,1,2,1,5,5,5,5,4,4,4,4,5,4,4,1,Male,18-24 years,Bachelor's Student,community Nursing College ,NURSING,Good,Yes,2026/11/27 7:49:10 PM GMT+6
+R235,3,3,4,3,3,1,4,5,5,4,4,2,3,1,3,4,4,5,2,5,3,4,4,3,1,4,1,4,Male,25-34 years,Master's Student,RUET,CSE,Good,Yes,2026/11/27 7:50:45 PM GMT+6
+R236,3,5,3,3,5,5,2,4,1,2,3,2,2,4,2,3,4,2,3,5,3,4,4,2,5,3,4,2,Female,18-24 years,Bachelor's Student,MBSTU,ICT,Good,Yes,2026/11/28 2:38:04 PM GMT+6
+R237,4,3,4,4,4,4,4,5,5,4,4,4,4,2,2,3,4,4,4,4,4,4,4,4,4,4,4,4,Female,35-44 years,University Teacher,MBSTU,CSE,Good,Yes,2026/11/28 9:48:16 PM GMT+6
+R238,4,4,4,5,4,4,4,4,4,5,4,4,5,4,4,4,4,4,4,4,5,4,4,4,4,4,4,4,Female,25-34 years,University Teacher,MBSTU,CSE,Good,Yes,2026/11/28 9:53:56 PM GMT+6
+R239,1,3,2,2,1,1,1,1,2,1,1,4,3,5,5,4,3,1,3,2,3,3,3,3,1,5,3,5,Female,25-34 years,University Teacher,MBSTU,ICT,High,Yes,2026/11/28 10:04:13 PM GMT+6
+R240,4,2,4,4,4,5,5,4,4,4,4,4,5,4,5,4,4,4,5,4,4,4,4,4,5,5,4,4,Male,35-44 years,University Teacher,MBSTU,ENGLISH,Good,Yes,2026/11/28 10:05:15 PM GMT+6
+R241,4,4,4,4,5,4,4,4,4,5,4,3,2,2,4,2,2,2,2,1,2,2,2,2,1,2,2,2,Male,35-44 years,University Teacher,AIUB,CSE,High,Yes,2026/11/28 10:15:01 PM GMT+6
+R242,4,5,5,4,5,4,4,5,5,4,5,4,5,5,4,5,5,4,4,5,4,5,5,5,4,5,4,5,Male,45 years and above,University Teacher,CoU,LAW,Low,Yes,2026/11/28 10:32:24 PM GMT+6
+R243,3,4,4,4,5,4,4,3,3,2,1,1,2,4,3,3,4,3,3,2,4,3,2,2,3,2,3,3,Male,25-34 years,University Teacher,CCN,CSE,High,Yes,2026/11/28 10:44:00 PM GMT+6
+R244,1,1,1,1,2,1,2,1,2,1,1,3,4,2,4,2,3,4,2,3,2,3,3,2,1,1,2,1,Female,25-34 years,University Teacher,BAIUST,CSE,Good,Yes,2026/11/28 10:50:57 PM GMT+6
+R245,3,4,2,4,3,4,4,3,4,5,5,1,2,2,2,3,3,2,3,1,5,4,3,5,5,4,5,5,Male,35-44 years,University Teacher,BAIUST,CSE,Good,Yes,2026/11/28 11:17:23 PM GMT+6
+R246,2,2,2,2,2,2,1,1,1,1,2,1,1,2,3,4,3,2,3,3,3,2,3,4,4,5,4,4,Male,25-34 years,University Teacher,CCN,LAW,High,Yes,2026/11/28 11:32:02 PM GMT+6
+R247,4,4,4,4,4,4,4,4,4,3,4,2,5,5,5,5,4,2,2,2,4,4,4,4,5,4,4,4,Male,25-34 years,University Teacher,CUST,CSE,Good,Yes,2026/11/29 12:03:51 AM GMT+6
+R248,3,4,3,3,3,2,3,4,3,2,3,4,2,4,2,4,2,2,1,1,4,2,4,3,2,2,3,3,Male,18-24 years,Bachelor's Student,Khulna University,CSE,Good,Yes,
+R249,4,5,3,3,3,5,4,4,5,4,5,3,5,4,3,5,4,3,3,3,3,2,3,3,3,1,1,3,Male,18-24 years,Bachelor's Student,Dhaka University,CSE,Good,Yes,
+R250,2,3,1,2,2,2,2,3,2,3,4,4,4,4,5,5,2,3,3,3,5,5,3,5,4,3,2,5,Female,18-24 years,Bachelor's Student,North South University,ICT,High,Yes,
+R251,1,2,2,2,2,3,5,3,5,4,3,3,3,4,5,4,3,5,5,5,1,3,3,3,4,2,3,3,Female,25-34 years,Bachelor's Student,BUP,ENGLISH,High,Yes,
+R252,3,5,3,4,5,5,2,3,3,2,2,3,3,4,2,2,4,4,5,4,3,3,4,3,4,3,4,3,Male,18-24 years,Bachelor's Student,SUST,CSE,Good,Yes,
+R253,4,4,4,5,4,4,4,4,5,4,4,4,4,5,4,4,4,4,4,5,4,5,4,4,5,4,4,5,Female,25-34 years,Master's Student,North South University,LAW,Good,Yes,
+R254,2,4,3,3,4,3,2,2,2,3,2,3,4,2,3,3,2,2,3,1,1,1,1,1,2,3,2,3,Male,18-24 years,Bachelor's Student,Rajshahi University,CSE,High,Yes,
+R255,1,1,1,1,1,1,3,2,2,3,2,2,1,2,2,1,2,1,2,2,5,4,5,3,5,5,4,3,Female,25-34 years,Master's Student,BUP,CSE,Good,Yes,
+R256,3,3,3,2,2,4,4,3,4,4,2,5,5,5,5,5,4,3,5,5,3,4,5,3,3,5,4,5,Male,18-24 years,Bachelor's Student,Rajshahi University,CSE,Good,Yes,
+R257,4,4,4,4,4,4,4,4,4,2,4,2,4,4,2,4,2,4,5,3,4,4,4,4,4,2,3,4,Male,18-24 years,Bachelor's Student,CUET,CSE,Good,Yes,
+R258,1,2,2,2,1,2,3,1,1,1,2,2,2,1,2,2,1,1,1,1,4,2,4,3,3,4,3,4,Female,18-24 years,Bachelor's Student,BUET,CSE,Good,Yes,
+R259,1,3,2,3,2,3,3,3,2,1,4,4,4,2,3,3,3,3,1,1,3,4,4,4,5,2,4,1,Male,18-24 years,Bachelor's Student,DU,ICT,Good,Yes,
+R260,3,4,2,4,4,3,1,1,2,2,1,3,3,4,4,4,5,5,5,5,3,2,2,2,3,3,3,3,Female,18-24 years,Bachelor's Student,KPJ Nursing College,BSC in Nursing,Good,Yes,
+R261,2,1,4,3,1,2,5,4,3,4,4,2,3,2,3,2,3,2,2,5,3,5,4,5,3,3,1,1,Male,25-34 years,Bachelor's Student,DU,CSE,High,Yes,
+R262,2,3,3,3,3,4,2,2,1,2,2,4,3,4,4,3,1,2,1,2,3,4,2,3,4,1,2,2,Male,18-24 years,Bachelor's Student,Dhaka University,ICT,High,Yes,
+R263,3,4,4,3,4,4,5,4,4,4,5,2,2,1,2,3,3,4,3,3,3,4,4,5,3,4,5,4,Male,25-34 years,Bachelor's Student,Dhaka University,ENGLISH,Good,Yes,
+R264,3,3,4,5,4,5,3,4,3,4,5,3,2,3,3,3,3,1,3,1,4,4,4,5,5,5,5,4,Male,18-24 years,Bachelor's Student,KPJ nursing College,CSE,High,Yes,
+R265,3,4,3,2,3,4,3,3,3,2,3,3,1,2,1,5,3,4,4,5,1,1,1,1,1,3,3,5,Male,25-34 years,Master's Student,Kpj nursing college,BSC in Nursing,Good,Yes,
+R266,5,3,4,2,4,1,1,1,1,1,1,1,2,1,2,2,1,2,1,1,2,2,3,3,2,2,2,1,Male,25-34 years,Bachelor's Student,DHAKA UNIVERSITY,CSE,Good,Yes,
+R267,3,3,4,4,3,3,4,4,4,3,3,4,4,4,3,4,2,2,3,3,3,4,4,3,3,4,3,4,Female,18-24 years,Bachelor's Student,RU,CSE,High,Yes,
+R268,3,4,4,3,3,4,5,3,5,2,5,3,2,2,3,3,4,4,3,3,3,1,3,1,1,2,2,3,Male,18-24 years,Bachelor's Student,Jamalpur Textile Engineering College,LAW,High,Yes,
+R269,3,2,1,1,2,1,4,2,2,4,2,2,2,2,2,3,1,3,3,2,1,1,1,2,3,3,4,2,Female,25-34 years,Master's Student,UIU,CSE,High,Yes,
+R270,3,3,3,4,3,3,3,4,3,3,3,4,3,3,3,3,4,3,4,3,3,3,3,4,3,3,3,4,Male,18-24 years,Bachelor's Student,Daffodil International University,CSE,High,Yes,
+R271,4,4,3,2,2,2,3,3,3,4,4,4,4,3,3,3,4,5,4,3,3,5,4,4,3,5,4,4,Male,25-34 years,University Teacher,Daffodil International University,CSE,Good,Yes,
+R272,4,4,2,3,4,3,4,3,4,3,3,3,3,5,4,4,3,1,3,3,3,5,3,4,5,4,5,4,Male,25-34 years,University Teacher,Daffodil International University,CSE,High,Yes,
+R273,5,5,5,4,4,5,5,5,5,5,5,3,3,2,3,2,3,3,2,3,3,3,3,4,3,5,4,4,Male,35-44 years,University Teacher,Daffodil International University,CSE,Good,Yes,
+R274,2,2,2,1,3,1,2,3,3,5,3,3,2,4,4,5,3,1,1,3,4,3,4,5,5,3,4,4,Female,18-24 years,Bachelor's Student,Daffodil International University,SWE,Good,Yes,
+R275,5,4,3,4,3,4,3,3,4,5,5,4,4,5,4,3,4,2,5,5,5,4,5,5,5,5,5,4,Female,18-24 years,Bachelor's Student,Daffodil International University,SWE,High,Yes,
+R276,2,2,2,3,3,2,2,2,1,2,2,3,2,2,2,2,3,4,2,2,3,2,1,2,2,2,2,1,Female,25-34 years,Bachelor's Student,Daffodil International University,CSE,Good,Yes,
+R277,2,5,2,4,4,2,3,4,3,2,2,5,5,3,5,5,5,5,3,1,4,4,2,4,2,3,2,3,Female,25-34 years,Bachelor's Student,Daffodil International University,CSE,High,Yes,
+R278,1,1,2,2,3,3,1,2,3,2,2,4,3,1,3,3,3,2,4,3,4,3,2,2,2,3,3,2,Male,18-24 years,Bachelor's Student,Dhaka University,BBA,High,Yes,
+R279,3,4,3,4,4,4,4,4,3,3,3,2,4,4,4,4,2,2,2,2,4,4,4,4,4,4,4,4,Female,18-24 years,Bachelor's Student,DIU,CSE,High,Yes,
+R280,3,2,2,2,2,1,2,3,3,1,1,3,4,3,5,2,2,1,3,3,2,2,1,2,3,1,1,1,Female,25-34 years,Master's Student,UIU,EEE,Good,Yes,
+R281,2,2,3,3,1,3,4,4,4,4,4,2,4,4,3,3,2,5,3,1,4,3,4,4,4,3,1,1,Female,18-24 years,Bachelor's Student,DIU,CSE,High,Yes,
+R282,3,3,3,2,3,4,1,4,3,3,3,1,2,1,2,2,5,2,2,3,3,3,3,3,3,2,4,1,Female,25-34 years,Bachelor's Student,DIU,CSE,Good,Yes,
+R283,4,4,4,5,5,4,4,4,5,4,4,4,5,4,5,4,4,4,4,4,5,4,4,4,5,4,5,5,Male,18-24 years,Bachelor's Student,Daffodil international University,CSE,High,Yes,
+R284,1,1,1,1,1,1,5,3,3,1,1,1,2,3,2,4,3,5,3,3,2,4,3,3,2,1,2,4,Female,25-34 years,Bachelor's Student,Daffodil international University,CSE,High,Yes,
+R285,4,5,4,4,5,4,5,4,4,5,4,5,4,4,4,5,4,4,5,4,4,4,5,5,4,5,5,4,Female,25-34 years,Bachelor's Student,Daffodil International University,CSE,High,Yes,
+R286,4,4,4,3,2,4,4,5,4,3,4,4,2,4,3,5,1,3,1,4,5,4,3,3,5,5,5,5,Male,18-24 years,Bachelor's Student,Daffodil international university,CSE,Good,Yes,
+R287,1,3,2,4,5,1,4,3,2,4,2,4,3,4,5,4,3,3,4,2,2,3,3,2,4,3,2,3,Male,18-24 years,Master's Student,JU,CSE,High,Yes,
+R288,4,4,4,4,4,3,4,4,3,3,3,3,4,5,5,4,3,2,2,2,4,4,4,4,4,2,1,2,Male,18-24 years,Bachelor's Student,DIU,CSE,Good,Yes,
+R289,2,4,3,2,4,3,5,4,3,3,5,5,4,3,3,5,3,4,3,4,4,3,3,4,4,4,4,5,Female,25-34 years,Master's Student,DIU,CSE,Good,Yes,
+R290,5,5,5,5,5,5,5,5,5,5,5,5,5,4,4,4,5,4,4,4,4,4,4,5,5,5,4,4,Male,18-24 years,Bachelor's Student,DIU,CSE,High,Yes,
+R291,4,4,2,4,2,3,4,5,5,4,4,4,5,5,4,5,4,4,5,4,4,4,5,5,4,4,4,4,Male,18-24 years,Bachelor's Student,UAP,CSE,Good,Yes,
+R292,1,2,2,2,3,1,5,3,4,5,4,1,1,2,2,1,3,3,1,3,3,3,4,3,3,2,2,1,Male,25-34 years,Bachelor's Student,UAP,CSE,High,Yes,
+R293,3,4,4,1,2,2,2,3,3,2,1,4,3,4,2,2,3,1,3,1,1,3,2,2,1,2,1,2,Male,18-24 years,Bachelor's Student,IUBAT,CSE,High,Yes,
+R294,4,4,4,4,4,5,5,4,5,5,4,4,5,4,4,5,4,5,4,4,4,4,5,4,4,4,4,5,Male,25-34 years,Bachelor's Student,AIUB,CSE ,High,Yes,
+R295,3,5,4,5,4,5,5,5,4,5,5,2,3,2,3,4,2,3,3,3,4,3,2,3,5,2,1,3,Male,25-34 years,Bachelor's Student,JU,SWE,Good,Yes,
+R296,3,5,5,5,4,4,4,2,4,2,3,3,3,3,3,4,3,2,3,2,4,4,4,5,4,2,2,2,Male,18-24 years,Bachelor's Student,AUST,CSE,High,Yes,
+R297,3,3,4,1,1,5,4,4,3,3,4,3,5,3,3,5,4,3,3,3,4,3,4,4,3,4,4,5,Male,18-24 years,Bachelor's Student,AUST,CSE,Good,Yes,
+R298,3,3,4,4,3,3,4,4,2,3,4,5,5,5,5,5,3,2,2,2,4,4,4,4,4,3,2,2,Male,18-24 years,Bachelor's Student,AUST,CSE,High,Yes,
+R299,5,4,4,4,5,5,5,5,5,4,5,3,2,3,1,3,4,4,3,1,3,3,1,2,4,5,5,3,Male,18-24 years,Bachelor's Student,AIUB,BBA,High,Yes,
+R300,1,1,2,1,3,2,5,4,5,5,4,5,5,4,4,5,2,4,4,4,2,2,5,4,4,2,3,2,Male,18-24 years,Bachelor's Student,AIUB,CSE,High,Yes,
+R301,2,3,2,2,4,5,1,2,3,1,4,4,5,3,5,4,4,2,5,3,2,1,1,1,2,3,2,2,Male,18-24 years,Bachelor's Student,UIU,CSE,Good,Yes,
+R302,2,2,3,3,4,4,5,4,5,5,5,3,5,5,4,5,3,4,2,4,4,4,4,4,4,3,3,2,Male,18-24 years,Bachelor's Student,UIU,CSE,High,Yes,
+R303,3,3,3,4,2,2,3,2,4,4,4,3,4,3,4,3,5,4,5,5,4,5,5,5,5,5,4,4,Male,18-24 years,Bachelor's Student,UIU,CSE,Good,Yes,
+R304,5,4,3,5,2,4,5,2,3,5,4,1,1,2,1,2,4,3,2,3,2,1,2,2,1,1,1,2,Female,18-24 years,Bachelor's Student,DU,ICT,High,Yes,
+R305,2,3,2,4,4,3,2,5,4,4,3,3,4,4,3,3,3,2,4,3,3,4,2,3,5,4,5,4,Female,18-24 years,Bachelor's Student,DU,CSE,Good,Yes,
+R306,2,2,2,1,2,2,3,3,2,3,4,5,5,4,4,5,2,1,2,2,3,4,3,4,3,4,3,5,Female,18-24 years,Bachelor's Student,DU,CSE,High,Yes,
+R307,4,5,4,4,3,4,5,5,4,5,5,4,4,5,4,2,4,4,3,3,3,4,2,2,1,1,1,1,Male,18-24 years,Bachelor's Student,AUST,SWE,High,Yes,
+R308,4,4,4,4,5,4,4,5,4,4,5,4,4,4,4,4,4,5,4,4,4,4,4,4,5,4,4,4,Male,18-24 years,Bachelor's Student,CCN,CSE,Good,Yes,
+R309,3,3,3,3,4,1,4,2,3,4,3,1,2,2,1,2,3,5,5,3,2,1,1,1,2,1,1,1,Female,18-24 years,Bachelor's Student,American International University-Bangladesh,BBA,High,Yes,
+R310,4,4,3,2,3,5,2,3,3,4,4,2,2,2,3,2,2,1,3,4,5,2,3,4,4,3,4,4,Male,25-34 years,Bachelor's Student,American International University-Bangladesh,CSE,Good,Yes,
+R311,2,2,3,2,4,5,5,3,4,3,4,4,3,5,4,4,3,5,4,4,3,3,4,3,3,4,4,4,Male,25-34 years,Bachelor's Student,UIU,CSE,High,Yes,
+R312,4,3,3,2,2,3,4,5,2,2,4,5,4,4,3,5,1,2,1,2,3,3,2,4,2,1,1,2,Female,18-24 years,Bachelor's Student,UIU,CSE,High,Yes,
+R313,4,4,4,4,4,4,4,4,4,4,5,4,4,4,3,4,4,4,4,4,4,4,4,4,4,4,4,4,Female,18-24 years,Bachelor's Student,UIU,CSE,Good,Yes,
+R314,2,2,4,3,3,2,3,3,3,4,2,5,3,4,4,4,2,2,3,3,1,3,2,2,1,1,1,1,Male,18-24 years,Bachelor's Student,DU,ICT,Good,Yes,
+R315,3,4,4,3,3,3,3,2,1,2,2,2,2,2,2,4,4,5,5,5,2,3,3,2,3,1,2,1,Male,25-34 years,Bachelor's Student,DU,CSE,High,Yes,
+R316,3,1,2,3,2,2,4,4,4,3,2,1,1,2,2,2,2,3,3,3,5,3,3,3,4,2,2,2,Male,18-24 years,Bachelor's Student,DU,CSE,High,Yes,
+R317,2,1,1,1,3,2,4,3,3,5,4,5,5,4,5,4,3,4,3,3,2,1,1,2,2,3,2,4,Female,18-24 years,Bachelor's Student,AUST,SWE,Good,Yes,
+R318,5,5,5,5,4,5,5,5,2,3,2,4,3,4,4,5,3,2,2,1,1,3,1,1,2,4,4,3,Female,18-24 years,Bachelor's Student,CCN,CSE,Good,Yes,
+R319,4,2,2,3,3,3,3,4,3,2,5,4,5,5,5,3,1,2,3,3,5,4,4,3,3,3,1,4,Male,18-24 years,Bachelor's Student,CCN,CSE,High,Yes,
+R320,4,5,4,2,4,5,4,5,2,4,4,1,2,3,1,1,4,3,4,1,4,4,5,4,3,5,4,4,Female,35-44 years,University Teacher,CCN,CSE,Good,Yes,
+R321,4,4,5,4,3,5,3,5,5,3,5,3,5,2,3,3,1,4,5,4,3,5,4,4,5,4,4,5,Male,18-24 years,Bachelor's Student,CCN,CSE,High,Yes,
+R322,2,3,4,3,4,3,3,3,3,2,4,1,2,3,1,2,3,4,3,3,3,2,4,2,3,1,3,2,Male,35-44 years,Bachelor's Student,CCN,BBA,Good,Yes,
+R323,4,5,3,4,3,2,5,2,3,5,4,4,4,3,3,3,2,2,1,3,4,3,5,3,4,3,4,4,Female,18-24 years,Bachelor's Student,CoU,LAW,High,Yes,
+R324,2,2,3,2,2,1,2,2,3,3,2,3,3,5,3,4,3,2,1,3,4,2,4,3,3,2,2,3,Male,18-24 years,Bachelor's Student,CoU,LAW,High,Yes,
+R325,4,4,4,4,4,4,4,4,3,4,4,5,5,4,5,5,3,2,2,3,3,4,4,4,4,4,4,4,Male,18-24 years,Bachelor's Student,CoU,CSE,Good,Yes,
+R326,4,4,4,3,3,5,5,4,5,5,5,3,3,3,4,3,1,3,1,2,3,4,4,3,2,2,3,5,Male,18-24 years,Bachelor's Student,CCN,BBA,High,Yes,
+R327,1,1,2,2,2,3,4,2,3,5,5,5,4,3,3,2,3,4,3,1,3,3,2,5,2,5,5,4,Female,18-24 years,Bachelor's Student,DU,PHYSICS,Good,Yes,
+R328,2,4,3,3,3,4,2,4,4,4,3,2,2,2,3,2,3,2,1,5,4,3,4,4,5,4,5,4,Male,25-34 years,Bachelor's Student,CCN,BBA,High,Yes,
+R329,2,4,4,5,3,3,5,5,5,4,5,4,2,3,3,2,4,5,4,3,2,2,5,4,3,5,2,4,Male,18-24 years,Bachelor's Student,DU,PHYSICS,High,Yes,
+R330,2,1,1,2,1,2,2,1,1,2,3,5,4,4,5,5,3,1,3,3,5,5,4,5,5,5,4,5,Female,18-24 years,Bachelor's Student,CCN,CSE,Good,Yes,
+R331,4,4,4,5,5,4,4,4,5,5,4,4,4,5,3,4,4,4,3,4,4,5,5,5,4,4,5,4,Male,18-24 years,Bachelor's Student,DU,CSE,Good,Yes,
+R332,2,3,1,3,2,1,1,2,1,2,1,5,4,4,4,5,3,3,3,4,2,3,3,4,2,3,4,2,Male,18-24 years,Bachelor's Student,NSU,CSE,High,Yes,
+R333,3,2,2,2,2,2,3,3,3,3,3,2,3,3,3,2,5,5,5,5,4,2,3,3,3,1,1,1,Male,25-34 years,Bachelor's Student,BAIUST,CSE,High,Yes,
+R334,2,2,2,4,3,1,2,2,2,1,1,3,4,4,3,4,3,5,4,3,2,3,2,4,2,3,3,4,Male,25-34 years,Bachelor's Student,NSU,CSE,Good,Yes,
+R335,5,3,4,3,3,3,2,2,3,1,1,2,3,1,4,2,5,5,4,5,1,1,1,1,1,1,2,1,Male,18-24 years,Bachelor's Student,Daffodil international University ,CSE ,Good,Yes,
+R336,3,2,2,3,5,1,4,3,3,2,2,2,1,1,2,5,5,4,3,5,2,2,3,2,1,1,1,3,Male,25-34 years,Bachelor's Student,Daffodil international University ,BRE,High,Yes,
+R337,2,2,2,2,1,2,4,4,5,5,5,4,5,5,4,5,3,4,3,2,3,2,3,3,4,2,2,4,Male,18-24 years,Master's Student,Daffodil International University ,CSE,Good,Yes,
+R338,4,4,4,4,5,4,4,4,2,4,4,2,4,4,4,4,2,2,1,2,4,4,4,4,4,4,4,2,Male,25-34 years,Bachelor's Student,Daffodil international university ,SOFTWARE DEPARTMENT,Good,Yes,
+R339,2,3,4,4,5,4,4,5,2,4,3,1,1,3,1,1,5,5,5,4,5,3,5,4,4,3,3,3,Male,18-24 years,Bachelor's Student,Daffodil international University ,CSE ,Good,Yes,
+R340,3,4,3,3,4,5,3,3,4,3,4,2,2,1,2,2,3,4,5,4,3,4,4,4,5,5,5,3,Male,18-24 years,Bachelor's Student,Daffodil international University ,BRE,High,Yes,
+R341,4,5,5,4,5,5,3,3,3,3,4,1,1,1,1,1,2,4,3,3,5,5,5,5,4,5,4,4,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R342,4,4,4,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,4,2,4,4,4,4,Female,18-24 years,Bachelor's Student,Daffodil international university ,SOFTWARE DEPARTMENT,High,Yes,
+R343,4,4,4,4,3,3,4,3,3,4,3,3,5,5,5,5,5,5,5,3,2,3,3,3,3,5,5,5,Female,18-24 years,Master's Student,Daffodil internation university ,CSE,Good,Yes,
+R344,4,1,3,3,2,3,2,2,1,2,2,2,2,2,3,2,3,2,2,3,4,3,4,4,5,3,4,4,Female,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R345,2,1,3,1,1,1,2,1,2,1,1,3,2,5,4,3,1,4,4,4,2,3,5,5,2,3,2,2,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R346,5,5,4,5,5,4,4,4,4,5,5,3,2,3,3,3,4,3,4,5,3,2,5,4,2,3,2,3,Male,18-24 years,Master's Student,Daffodil International University ,CSE,Good,Yes,
+R347,3,3,3,1,1,1,1,3,2,3,1,2,2,3,3,2,3,3,3,2,1,1,1,1,2,2,3,3,Male,18-24 years,Bachelor's Student,Daffodil international university ,SOFTWARE DEPARTMENT,High,Yes,
+R348,2,4,4,3,4,4,3,1,3,3,3,5,5,5,4,4,5,5,5,3,3,3,2,4,3,4,4,2,Female,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R349,4,5,4,4,5,4,4,4,4,5,4,4,4,4,4,4,3,4,4,4,4,4,4,4,4,4,4,4,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R350,2,2,4,2,2,4,1,4,4,4,5,4,2,4,3,2,3,3,3,4,3,4,4,3,4,4,4,3,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R351,2,2,3,1,3,3,3,2,4,2,3,4,1,2,1,3,5,4,4,4,4,4,4,5,4,4,4,5,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R352,2,3,2,3,1,1,1,2,3,3,1,5,4,3,5,5,3,4,3,4,1,2,3,1,3,2,1,4,Female,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R353,1,3,3,1,3,1,1,3,2,3,1,4,4,3,5,5,2,3,3,3,2,3,2,2,4,2,2,4,Male,25-34 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R354,4,4,5,4,4,5,4,4,5,4,5,4,5,5,4,5,4,5,5,4,4,4,5,4,4,5,5,4,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R355,3,2,3,4,3,4,4,4,4,4,5,4,5,3,4,4,3,3,5,3,4,5,2,4,4,2,3,2,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R356,4,4,4,5,3,5,5,5,4,5,3,4,4,5,4,5,2,4,4,5,5,4,5,5,5,5,5,5,Female,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R357,4,4,4,5,4,4,4,4,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,Female,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R358,5,4,4,5,3,5,4,5,4,5,5,4,3,5,3,4,1,1,1,3,3,4,4,4,2,4,4,3,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R359,4,4,4,4,4,5,4,4,4,4,4,4,4,4,4,4,4,4,3,4,3,3,3,3,3,2,3,2,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R360,3,2,2,2,2,3,1,1,2,3,3,2,5,3,4,3,2,2,3,1,4,4,4,5,4,4,5,4,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R361,4,5,4,5,5,4,4,5,4,4,4,4,5,5,5,4,4,4,4,5,4,4,5,5,5,5,4,4,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R362,2,1,1,1,4,1,1,2,1,2,1,1,1,2,2,1,3,5,3,3,1,3,1,1,3,3,3,2,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R363,4,4,4,4,4,4,5,4,4,4,4,3,4,4,4,4,3,3,3,4,4,4,4,5,4,5,5,5,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R364,2,3,3,4,3,3,4,4,4,3,4,1,2,3,2,1,3,3,4,4,3,4,4,4,2,4,4,5,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R365,4,2,3,2,4,2,1,4,2,1,3,3,1,1,2,1,4,3,3,3,2,2,2,2,3,2,2,3,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R366,2,3,2,3,2,1,2,1,3,3,1,3,2,1,3,2,3,2,4,3,4,3,3,2,3,3,2,4,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R367,2,2,2,1,2,1,2,2,1,2,1,1,2,3,2,1,3,1,1,1,2,2,3,3,2,2,2,1,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R368,4,4,4,4,4,5,5,5,4,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,4,5,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R369,3,3,3,3,4,4,4,4,4,4,4,3,3,3,4,4,4,2,2,2,3,3,3,3,3,4,4,4,Male,25-34 years,University Teacher,Daffodil internation university,CSE,High,Yes,
+R370,3,3,3,3,4,3,3,3,3,3,3,3,3,3,3,3,3,3,3,3,4,3,3,4,3,3,4,3,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R371,3,5,4,5,4,1,4,3,4,4,4,3,3,2,4,2,4,3,4,3,3,2,4,3,1,3,1,1,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R372,4,3,4,4,5,4,4,4,4,4,4,4,4,5,4,5,4,4,5,4,5,4,4,4,4,4,5,4,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R373,5,3,3,1,2,4,4,3,4,5,5,3,3,4,4,3,4,5,3,5,5,4,5,4,5,5,4,5,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R374,2,2,1,3,3,4,1,5,4,3,4,5,5,5,5,5,3,3,4,3,2,3,1,3,5,4,5,4,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R375,4,2,4,2,4,5,1,1,3,3,2,5,5,4,5,4,5,5,4,5,3,4,4,4,2,3,2,2,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R376,4,5,4,5,5,4,5,5,5,5,5,5,3,4,5,5,5,5,5,4,5,5,5,5,4,5,5,5,Female,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R377,4,3,4,3,3,4,4,3,2,4,4,4,4,4,4,4,2,2,2,2,4,4,4,3,3,4,4,3,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R378,5,3,4,4,4,5,5,5,5,5,5,2,2,4,3,3,4,3,4,3,5,3,5,4,4,4,4,4,Male,35-44 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R379,3,3,4,3,3,3,3,4,4,3,5,3,2,3,2,3,4,3,3,3,4,3,5,4,5,4,5,5,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R380,5,5,3,2,5,4,4,4,5,5,5,4,5,5,4,4,4,3,3,2,4,4,4,5,5,4,4,3,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R381,2,3,3,5,5,4,3,2,4,2,2,1,2,2,3,2,4,2,5,4,2,1,1,1,1,1,1,2,Female,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R382,4,4,3,4,5,4,3,5,3,4,5,2,3,3,2,1,4,3,2,4,4,2,5,3,4,4,5,3,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R383,3,3,4,3,3,2,1,2,2,3,1,4,3,3,4,3,4,4,4,5,2,1,4,2,5,2,4,1,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R384,5,5,5,5,5,5,5,4,4,4,4,4,5,3,4,4,5,3,4,4,5,4,4,4,4,4,5,3,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R385,2,5,3,3,5,4,5,5,4,4,3,2,2,2,3,2,5,3,4,5,4,3,5,5,5,2,3,1,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R386,3,3,3,2,2,4,2,1,2,2,3,5,5,4,4,3,2,3,2,4,4,3,3,3,1,4,5,4,Male,18-24 years,Master's Student,Daffodil International University ,CSE,High,Yes,
+R387,3,4,5,5,5,5,3,5,4,4,3,3,4,2,2,1,5,3,4,5,4,3,3,5,4,5,4,3,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R388,2,3,3,2,3,4,2,1,2,3,2,3,5,4,3,3,1,1,1,2,3,4,2,3,4,3,4,1,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R389,5,5,5,5,4,4,2,5,3,4,5,2,1,3,3,2,3,1,2,4,5,2,5,3,4,5,3,1,Male,25-34 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R390,5,4,4,5,5,3,1,4,5,4,4,4,2,1,3,3,5,4,4,3,5,5,3,4,5,5,5,5,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R391,4,4,2,4,2,3,4,4,5,3,4,4,4,5,5,3,3,5,3,5,5,5,5,5,5,5,5,5,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R392,3,3,3,3,3,3,4,4,4,3,3,3,3,3,4,4,2,2,2,2,4,4,4,4,4,4,4,4,Male,18-24 years,Master's Student,Daffodil internation university ,CSE,Good,Yes,
+R393,2,2,3,2,3,3,4,4,2,3,1,2,2,3,2,1,3,4,3,3,2,2,4,3,1,5,4,4,Male,25-34 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R394,1,1,1,1,1,1,1,2,2,2,3,3,4,4,5,3,1,3,3,4,5,5,5,4,4,4,5,4,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R395,5,5,4,5,5,4,5,5,5,5,5,5,4,5,3,5,5,5,5,5,5,3,5,5,5,5,5,5,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R396,1,1,2,1,1,1,3,1,4,3,3,4,2,3,5,4,3,2,1,3,3,4,3,4,2,4,5,5,Female,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R397,3,4,4,4,2,2,2,3,3,4,2,3,3,4,2,3,3,2,2,3,3,5,2,3,2,3,2,4,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R398,4,2,3,3,3,3,5,3,4,3,4,3,3,3,3,2,3,3,2,1,3,3,3,4,3,4,4,5,Male,25-34 years,University Teacher,Daffodil International University ,CSE,Good,Yes,
+R399,4,4,2,4,5,2,2,4,4,4,2,4,4,5,5,5,5,3,4,5,4,4,4,4,5,4,4,4,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R400,2,3,1,3,3,3,4,3,5,4,5,4,2,3,3,3,3,4,4,3,3,2,3,4,2,5,4,5,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R401,4,4,4,5,4,4,4,5,4,4,5,4,5,4,4,5,4,5,5,5,4,4,4,5,4,4,4,5,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R402,3,3,4,4,3,4,5,2,3,2,3,2,3,3,3,4,2,2,2,3,5,3,5,5,5,5,5,5,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R403,3,4,4,3,2,4,3,1,3,2,3,1,2,1,1,2,3,2,1,3,3,5,5,5,4,5,3,3,Female,25-34 years,University Teacher,Daffodil International University ,CSE,High,Yes,
+R404,4,4,4,4,4,4,4,4,3,4,4,3,4,4,4,4,2,3,3,3,4,4,4,4,4,4,4,4,Male,25-34 years,University Teacher,Daffodil internation university ,CSE,Good,Yes,
+R405,4,4,4,4,4,4,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,5,4,4,4,5,Female,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R406,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,5,3,2,2,2,4,4,4,4,4,4,4,4,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R407,3,3,3,4,3,1,2,2,3,2,1,5,4,5,5,4,3,4,5,4,4,4,3,2,3,3,4,4,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R408,5,4,5,4,4,5,5,5,5,5,5,3,4,4,4,4,3,3,3,4,5,5,3,4,3,3,4,4,Female,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R409,5,5,4,3,4,2,3,2,2,2,1,1,2,2,1,4,4,5,5,5,2,2,2,2,2,2,2,2,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R410,1,1,2,2,2,1,1,2,1,2,1,4,2,5,2,3,4,3,5,2,3,2,3,2,3,1,2,1,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R411,4,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,3,4,4,4,4,4,4,4,5,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R412,4,3,4,5,2,2,2,2,1,2,3,4,3,4,4,3,1,3,2,1,2,3,1,4,4,1,2,2,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R413,5,4,4,3,3,5,3,5,5,5,5,2,3,2,3,3,2,2,2,4,5,4,4,4,5,4,4,5,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R414,2,3,1,3,2,3,1,4,1,3,3,1,1,2,1,2,4,2,3,4,2,3,4,2,1,1,1,1,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R415,2,3,4,3,4,3,2,3,4,2,1,2,1,2,2,2,5,5,4,5,1,2,3,3,1,1,1,4,Male,25-34 years,University Teacher,Daffodil International University ,CSE,High,Yes,
+R416,3,2,2,2,4,3,3,2,4,4,2,5,5,5,5,5,4,4,3,4,4,4,4,5,5,2,5,3,Female,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R417,5,5,5,5,5,5,4,5,5,5,3,1,1,1,1,1,4,4,3,4,3,4,3,3,3,3,3,2,Female,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R418,4,2,3,2,2,2,4,3,3,3,3,3,4,3,4,4,4,2,2,3,3,3,3,3,1,4,2,5,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R419,4,5,5,4,4,3,5,3,3,4,4,1,3,1,3,4,2,4,2,3,1,4,3,3,5,2,4,5,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R420,4,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,4,4,2,2,4,4,4,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R421,4,5,5,4,4,5,4,4,2,4,4,4,5,5,4,5,4,4,4,2,4,5,5,4,5,4,4,5,Female,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R422,5,4,4,4,4,4,4,4,4,4,4,4,4,4,2,4,3,3,3,3,5,5,5,5,5,5,4,4,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R423,4,4,4,4,3,4,3,5,4,3,3,4,3,4,3,4,3,4,4,4,4,3,4,4,4,4,4,4,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R424,5,4,2,4,3,3,2,4,1,4,3,5,5,5,5,5,5,5,4,3,5,5,5,5,5,5,5,5,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R425,4,5,5,4,5,5,5,5,5,5,5,4,4,4,5,3,3,3,5,5,5,5,5,5,5,5,5,5,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R426,5,3,5,4,4,3,4,3,4,4,3,5,5,5,4,4,3,2,2,1,3,3,4,2,1,3,1,3,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R427,1,1,2,1,1,3,3,4,3,4,3,4,3,5,3,4,3,3,3,1,4,4,3,4,2,2,2,4,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R428,4,4,4,4,4,4,4,4,4,4,4,3,3,4,4,4,3,3,3,2,2,4,2,2,4,4,3,4,Male,35-44 years,University Teacher,Daffodil internation university ,CSE,Good,Yes,
+R429,3,3,3,2,1,4,2,5,3,3,5,3,1,4,4,2,4,3,3,4,5,5,5,5,5,5,5,4,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R430,4,5,3,4,5,5,5,5,5,5,5,3,5,4,3,4,2,2,1,1,4,4,4,4,4,4,5,5,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Low,Yes,
+R431,2,2,3,2,3,3,2,2,2,2,1,2,3,2,3,2,3,2,2,2,2,3,3,2,2,2,1,1,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R432,3,3,3,3,4,3,3,3,3,3,3,3,3,4,3,3,3,3,3,3,3,3,3,3,3,4,3,3,Female,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R433,1,2,2,1,2,1,1,2,3,1,3,2,1,2,3,3,2,2,2,2,3,3,4,4,4,3,2,5,Female,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R434,3,2,3,3,4,4,4,3,3,5,3,1,1,1,2,1,4,5,2,3,3,3,4,3,1,3,2,3,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Low,Yes,
+R435,3,3,2,3,2,1,3,2,1,4,3,2,2,2,3,2,4,2,5,3,1,3,1,4,1,2,2,2,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Low,Yes,
+R436,2,1,2,1,1,1,2,2,3,1,2,2,2,2,2,1,4,5,5,5,1,1,3,1,1,1,1,1,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,Low,Yes,
+R437,3,3,3,3,3,2,2,2,2,2,2,3,1,4,3,4,5,5,5,4,4,4,4,3,3,3,3,3,Male,25-34 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R438,3,2,4,4,2,3,2,2,4,3,4,3,3,1,3,4,4,1,3,1,4,5,3,4,5,4,3,5,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R439,4,3,4,4,4,3,5,3,5,3,5,3,1,2,1,3,5,5,5,5,3,3,5,3,3,3,2,3,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R440,4,3,1,4,3,4,3,2,4,3,4,4,4,3,3,3,3,4,4,2,3,2,1,3,3,4,4,3,Female,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R441,3,4,3,2,3,4,5,4,3,3,4,3,4,4,4,4,3,5,5,5,4,4,4,5,4,3,4,3,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R442,2,4,2,3,4,3,4,3,5,4,4,3,1,1,1,1,1,1,2,3,2,2,4,2,2,3,2,1,Male,35-44 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R443,4,2,5,3,4,5,3,3,4,5,5,2,1,4,1,1,4,3,3,3,3,5,4,3,2,3,1,2,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R444,2,2,3,2,2,1,2,2,5,3,2,4,3,2,3,2,3,4,3,3,2,3,2,2,1,3,2,1,Male,35-44 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R445,5,3,4,3,3,4,4,4,5,3,5,2,2,2,2,1,4,4,5,5,5,5,3,4,5,5,3,2,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R446,2,1,2,1,2,2,3,2,2,1,1,3,2,2,1,3,4,5,5,4,2,1,2,2,4,4,4,3,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R447,1,2,2,2,2,3,4,2,3,5,4,3,3,3,3,4,3,2,4,3,4,4,2,5,3,5,4,5,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R448,5,3,5,5,5,4,5,5,5,5,4,4,4,5,5,2,4,2,3,4,3,5,4,5,5,5,5,5,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R449,2,2,4,2,3,3,1,4,3,5,3,4,2,3,4,3,5,4,5,5,4,3,3,3,2,4,3,3,Female,25-34 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R450,3,3,2,3,2,1,5,3,5,4,3,2,4,2,3,3,5,5,5,4,4,3,2,5,1,5,4,5,Female,25-34 years,University Teacher,Daffodil International University ,CSE,High,Yes,
+R451,5,5,4,5,4,5,2,1,2,1,3,1,1,1,2,1,1,1,1,3,2,2,3,2,1,2,2,3,Male,25-34 years,University Teacher,Daffodil International University ,CSE,Good,Yes,
+R452,3,3,3,3,2,2,5,3,3,3,3,3,2,3,2,3,4,5,5,4,4,3,2,2,1,2,3,2,Male,25-34 years,University Teacher,Daffodil internation university ,CSE,Good,Yes,
+R453,4,5,5,3,4,5,4,4,4,4,3,4,5,3,5,3,3,3,4,3,2,4,4,3,4,4,3,2,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R454,3,3,4,4,2,3,2,2,1,2,2,4,1,2,2,1,2,4,2,2,2,3,2,2,2,3,2,1,Female,25-34 years,University Teacher,Daffodil International University ,CSE,Good,Yes,
+R455,4,5,5,4,2,3,2,2,1,1,2,2,3,2,4,3,5,4,4,5,1,2,2,3,2,4,3,3,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R456,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,5,4,5,5,5,5,Male,35-44 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R457,4,3,4,5,3,3,4,3,3,4,3,3,3,4,4,2,2,4,4,5,5,4,5,4,3,5,4,5,Male,25-34 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R458,3,3,3,3,4,3,1,3,2,3,3,1,2,3,2,1,3,1,1,1,3,4,1,2,5,3,5,2,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R459,3,4,4,3,4,5,2,3,3,4,4,4,5,5,3,4,3,3,3,3,5,4,3,3,4,2,4,3,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R460,5,5,4,4,5,5,4,5,4,4,4,3,2,3,1,2,2,4,3,3,2,3,4,3,5,3,4,4,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R461,1,2,4,3,3,3,2,4,1,3,4,4,2,4,3,4,3,5,3,3,4,4,2,4,2,3,3,3,Male,25-34 years,Bachelor's Student,Daffodil internation university,CSE,Low,Yes,
+R462,2,2,2,1,2,2,2,1,2,2,2,4,3,4,2,2,2,2,2,2,2,2,1,2,2,2,2,2,Male,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R463,3,4,3,3,3,4,4,4,3,4,4,4,5,4,4,4,4,3,3,4,4,4,4,4,4,2,4,3,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R464,2,1,2,1,1,2,2,1,1,1,2,5,4,5,5,4,5,5,5,5,3,3,1,2,1,2,1,2,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R465,4,5,4,4,4,4,4,4,4,4,3,4,5,3,4,4,3,3,3,2,4,4,4,5,4,4,4,4,Male,35-44 years,Bachelor's Student,Daffodil internation university,CSE,Low,Yes,
+R466,3,1,2,1,1,4,1,1,1,1,3,4,4,4,5,5,5,5,4,4,2,1,1,1,1,1,3,2,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Low,Yes,
+R467,3,3,5,5,4,3,4,3,5,5,2,4,4,3,4,3,4,4,2,3,3,4,2,3,2,2,3,3,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Low,Yes,
+R468,3,4,4,2,3,2,5,4,4,4,4,4,5,4,4,4,4,3,3,3,5,4,4,4,4,4,4,3,Male,35-44 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R469,4,2,2,2,2,1,2,2,4,4,2,4,5,4,5,3,3,3,1,4,3,4,5,4,3,4,4,2,Female,35-44 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R470,4,5,4,4,3,4,4,4,4,2,1,3,4,3,5,5,4,4,5,4,5,4,3,3,4,4,4,5,Male,45 years and above,University Teacher,Daffodil International University ,CSE,Good,Yes,
+R471,2,2,4,2,3,2,3,4,2,3,3,2,3,3,4,3,1,2,1,1,3,2,4,3,3,4,2,2,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R472,5,5,5,4,5,5,5,4,5,4,4,4,4,4,3,4,4,4,4,4,5,5,5,5,5,5,5,4,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R473,2,1,3,2,1,2,1,2,2,1,3,3,3,4,4,4,4,2,2,5,2,1,4,3,4,4,5,5,Male,35-44 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R474,3,2,4,2,3,3,3,2,2,2,3,1,1,3,2,1,5,4,3,2,1,1,1,2,1,1,1,1,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R475,2,3,3,3,3,1,2,3,2,2,1,3,2,2,3,4,3,3,4,4,3,5,5,3,4,3,4,4,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R476,1,2,2,1,1,1,1,3,2,2,3,3,3,2,3,5,4,2,2,3,3,2,4,4,4,1,1,1,Male,18-24 years,Bachelor's Student,Daffodil International University ,SWE,High,Yes,
+R477,5,4,3,4,4,5,2,4,3,3,4,1,1,2,3,3,4,2,4,5,3,4,4,5,3,4,4,5,Male,35-44 years,Master's Student,Daffodil internation university ,SWE,High,Yes,
+R478,3,4,3,3,4,3,5,5,5,5,4,2,3,2,3,3,3,5,4,3,5,4,3,4,4,4,4,3,Male,25-34 years,Bachelor's Student,Daffodil internation university,SWE,High,Yes,
+R479,4,4,4,5,4,4,4,5,5,4,4,4,5,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,Male,35-44 years,Master's Student,Daffodil International University ,SWE,Good,Yes,
+R480,4,5,5,5,3,5,5,5,5,5,5,4,4,4,4,3,4,5,4,5,4,3,5,4,5,5,5,5,Female,18-24 years,Bachelor's Student,Daffodil internation university ,SWE,Good,Yes,
+R481,2,2,4,3,3,1,5,4,5,4,3,3,2,1,2,3,1,2,2,3,4,4,4,4,4,4,3,3,Male,18-24 years,Bachelor's Student,Daffodil internation university,SWE,High,Yes,
+R482,4,5,5,4,4,5,4,4,4,5,5,4,4,4,4,4,4,3,3,3,4,4,4,4,4,4,4,4,Male,25-34 years,University Teacher,Daffodil International University ,SWE,Good,Yes,
+R483,4,5,4,4,3,4,4,5,4,4,3,5,5,4,4,2,2,1,2,2,4,3,2,3,3,2,2,1,Male,18-24 years,Bachelor's Student,Daffodil International University ,SWE,Good,Yes,
+R484,5,3,5,5,2,4,1,2,1,1,4,3,4,2,2,2,3,3,5,4,3,4,3,2,5,3,5,2,Male,25-34 years,Bachelor's Student,Daffodil internation university ,SWE,High,Yes,
+R485,3,4,4,4,4,5,5,4,4,4,5,4,3,3,2,4,2,5,4,3,3,4,2,5,4,3,4,3,Male,25-34 years,Bachelor's Student,Daffodil internation university,SWE,Good,Yes,
+R486,5,5,5,5,5,5,5,4,4,4,5,4,5,5,5,5,3,2,3,2,5,5,5,5,5,5,5,5,Male,25-34 years,Bachelor's Student,Daffodil International University ,SWE,High,Yes,
+R487,2,2,3,3,2,1,1,2,3,1,2,3,3,3,4,4,2,1,3,4,3,5,5,4,4,5,4,5,Male,25-34 years,Bachelor's Student,Daffodil International University ,SWE,Good,Yes,
+R488,3,4,5,4,3,5,4,5,4,3,4,5,5,5,5,5,3,2,3,3,4,4,5,4,4,5,3,4,Female,18-24 years,Bachelor's Student,Daffodil internation university ,EEE,High,Yes,
+R489,2,4,2,5,5,4,5,1,3,5,1,3,4,2,3,2,5,4,4,2,3,3,1,3,2,4,5,5,Male,25-34 years,Bachelor's Student,Daffodil internation university,EEE,Good,Yes,
+R490,5,5,5,5,5,5,5,3,4,5,5,2,2,2,3,2,4,4,2,4,3,3,4,3,2,1,2,1,Male,18-24 years,Bachelor's Student,Daffodil International University ,EEE,Good,Yes,
+R491,2,2,3,2,2,1,2,3,2,3,3,2,3,3,4,5,2,3,4,3,2,3,2,1,1,1,1,2,Male,35-44 years,Bachelor's Student,Daffodil International University ,EEE,High,Yes,
+R492,5,5,5,3,4,5,4,2,3,2,2,2,2,1,2,1,4,2,1,1,5,3,3,1,3,4,2,3,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R493,1,2,2,1,2,2,3,2,3,1,3,5,4,2,5,4,1,4,3,5,2,3,4,3,2,4,2,3,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R494,4,4,4,4,4,3,4,4,4,4,4,4,4,4,3,4,3,3,3,2,4,4,4,4,4,4,4,4,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R495,1,1,2,1,1,1,2,1,1,2,2,5,3,4,4,4,2,1,1,1,3,1,1,2,1,2,1,2,Male,25-34 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R496,3,2,3,2,2,2,4,2,1,3,2,1,2,1,1,1,3,3,4,5,3,2,1,3,3,4,3,2,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R497,2,3,3,2,1,2,2,2,4,4,3,4,4,3,4,4,3,2,3,3,2,3,4,2,1,3,3,4,Male,25-34 years,University Teacher,Daffodil International University ,CSE,High,Yes,
+R498,5,4,4,3,4,5,4,3,4,4,4,4,5,3,3,5,4,4,5,2,3,4,3,3,3,4,4,5,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R499,2,2,2,4,4,3,5,4,4,4,4,3,4,2,3,3,3,4,3,1,2,1,1,2,2,2,3,2,Female,18-24 years,PhD Student,Daffodil internation university,CSE,Good,Yes,
+R500,4,4,5,4,3,5,4,3,4,3,4,4,5,4,5,3,4,3,3,4,4,4,3,2,3,4,5,4,Female,35-44 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R501,2,2,3,2,4,3,3,5,4,4,3,3,2,3,1,2,1,1,1,4,1,3,3,1,2,1,2,1,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R502,4,5,3,5,3,5,4,2,2,3,4,4,4,4,5,4,4,4,3,4,5,4,4,4,3,4,4,3,Female,18-24 years,Master's Student,Daffodil internation university ,CSE,Good,Yes,
+R503,3,2,1,1,2,1,4,2,2,2,3,5,4,4,4,5,2,4,1,2,4,4,3,3,3,2,1,2,Male,35-44 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R504,4,5,3,4,3,4,3,4,4,3,2,2,2,2,2,1,2,2,1,3,3,3,3,2,2,4,1,2,Male,18-24 years,Master's Student,Daffodil International University ,CSE,Good,Yes,
+R505,3,3,3,3,4,4,4,3,4,4,3,2,1,2,1,4,2,3,4,4,3,4,3,4,4,2,3,5,Male,35-44 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R506,1,3,5,3,3,2,2,4,3,4,2,2,5,4,4,5,4,4,3,3,2,5,5,4,1,4,2,3,Male,25-34 years,University Teacher,Daffodil internation university ,CSE,High,Yes,
+R507,2,5,2,4,4,4,1,3,3,4,4,3,1,2,4,4,4,2,4,3,4,3,1,3,5,4,2,4,Female,25-34 years,University Teacher,Daffodil internation university,CSE,Good,Yes,
+R508,4,5,5,5,5,5,2,3,3,3,5,2,1,1,1,2,3,2,3,2,3,3,2,2,2,2,3,3,Male,25-34 years,University Teacher,Daffodil International University ,CSE,Good,Yes,
+R509,3,3,4,4,2,3,3,4,2,2,1,2,3,2,3,5,1,2,1,2,2,3,2,3,2,3,2,5,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R510,1,1,2,1,3,1,4,2,3,4,1,4,1,3,4,2,4,5,4,3,3,1,2,2,1,3,1,1,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R511,3,3,4,2,3,3,4,4,2,4,3,4,5,2,3,3,2,2,2,4,3,2,2,1,2,3,2,2,Female,25-34 years,Bachelor's Student,Daffodil internation university,CSE,Good,Yes,
+R512,2,1,1,2,2,3,2,3,4,3,5,5,5,5,5,5,4,4,5,3,3,2,4,3,1,4,1,5,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R513,5,5,5,4,4,5,5,4,4,4,5,5,5,5,5,5,3,3,3,3,5,5,5,5,5,5,5,5,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R514,5,3,4,3,5,1,3,3,2,2,1,4,3,2,3,3,3,4,4,5,4,4,5,3,3,4,4,3,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R515,3,3,2,3,3,3,3,4,3,5,3,4,4,4,4,2,2,1,3,1,3,4,1,4,3,1,2,1,Male,35-44 years,PhD Student,Daffodil internation university,CSE,High,Yes,
+R516,4,5,4,5,4,5,4,4,5,5,4,4,4,4,5,5,4,4,5,5,4,4,5,4,5,4,4,5,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R517,5,3,4,4,5,4,1,5,3,4,2,5,4,3,4,5,2,1,3,1,1,2,4,2,1,2,2,1,Female,25-34 years,Bachelor's Student,Daffodil International University ,NFE,High,Yes,
+R518,3,2,2,4,5,5,4,1,2,2,4,3,3,1,2,4,5,2,3,3,3,4,3,5,4,2,4,4,Female,35-44 years,Bachelor's Student,Daffodil International University ,NFE,High,Yes,
+R519,3,4,3,2,1,4,4,1,2,3,2,2,3,3,3,4,2,2,1,3,4,3,4,3,3,2,2,2,Male,35-44 years,Bachelor's Student,Daffodil internation university ,NFE,Good,Yes,
+R520,3,4,4,5,5,4,4,4,3,3,4,3,3,3,4,3,4,5,4,3,3,5,4,5,5,3,4,3,Female,45 years and above,Bachelor's Student,Daffodil internation university,NFE,High,Yes,
+R521,3,4,4,4,3,3,3,3,2,1,3,1,2,1,1,1,5,5,2,3,3,1,3,2,1,2,1,1,Male,25-34 years,Bachelor's Student,Daffodil International University ,NFE,Good,Yes,
+R522,4,5,3,4,5,4,4,2,2,4,3,2,3,1,1,2,2,2,1,1,1,2,4,2,5,2,4,1,Male,25-34 years,Bachelor's Student,Daffodil International University ,NFE,Good,Yes,
+R523,3,3,4,3,2,2,4,3,3,3,3,3,4,3,4,2,2,3,3,2,3,3,3,3,1,3,2,4,Female,18-24 years,Bachelor's Student,Daffodil internation university ,NFE,High,Yes,
+R524,1,2,3,4,3,4,3,4,4,5,3,1,2,2,2,2,3,4,2,5,5,5,4,5,4,2,3,2,Male,25-34 years,Bachelor's Student,Daffodil internation university,NFE,Good,Yes,
+R525,5,4,4,4,5,3,1,1,2,3,1,3,3,3,4,1,5,3,4,1,4,2,1,3,2,3,3,1,Male,18-24 years,Bachelor's Student,Daffodil International University ,NFE,High,Yes,
+R526,2,2,3,3,1,3,2,2,2,2,2,3,2,2,2,1,2,2,3,2,2,2,3,2,1,1,1,1,Male,35-44 years,Bachelor's Student,Daffodil International University ,NFE,Good,Yes,
+R527,4,4,4,4,4,4,4,4,4,4,4,5,4,4,4,5,4,4,4,4,2,4,2,4,2,4,4,4,Male,25-34 years,Bachelor's Student,Daffodil internation university ,NFE,High,Yes,
+R528,4,5,4,4,5,4,4,4,4,5,4,4,5,4,4,4,5,4,4,2,4,4,4,4,4,4,4,5,Female,25-34 years,University Teacher,Daffodil internation university,NFE,High,Yes,
+R529,2,3,4,2,2,2,4,4,3,3,2,3,4,4,4,5,3,3,4,2,1,1,1,1,1,1,2,3,Male,25-34 years,Bachelor's Student,Daffodil International University ,NFE,Good,Yes,
+R530,4,4,4,5,4,5,4,4,4,5,4,4,4,4,5,5,4,4,4,4,4,4,4,4,5,5,4,4,Male,25-34 years,University Teacher,Daffodil International University ,NFE,High,Yes,
+R531,3,4,3,3,4,3,3,3,3,3,2,4,4,4,4,3,5,4,4,4,3,1,3,2,2,3,5,3,Male,25-34 years,Bachelor's Student,Daffodil internation university ,NFE,Good,Yes,
+R532,3,4,5,4,5,5,3,5,4,4,3,3,2,2,2,2,4,4,3,1,3,3,3,4,3,4,3,4,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R533,1,2,1,2,2,2,4,3,4,3,3,3,2,2,3,1,4,5,4,4,2,2,2,1,1,3,1,1,Male,35-44 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R534,2,1,2,1,2,3,2,3,3,4,5,4,2,2,4,3,3,1,5,5,2,1,2,3,2,3,2,2,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R535,4,4,4,4,4,3,4,3,3,4,4,5,5,5,5,5,3,3,3,3,3,4,4,4,3,4,4,4,Male,35-44 years,University Teacher,Daffodil internation university ,CSE,Good,Yes,
+R536,5,4,4,5,4,4,4,4,5,4,4,4,4,4,4,5,4,5,5,4,2,4,4,2,3,4,5,4,Male,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R537,4,4,4,4,4,5,4,5,5,4,5,4,5,5,4,5,4,4,4,4,2,5,5,4,2,4,5,4,Female,18-24 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R538,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,1,1,1,1,2,2,Male,25-34 years,University Teacher,Daffodil International University ,CSE,Good,Yes,
+R539,4,4,4,4,5,3,4,5,4,3,3,1,2,4,2,3,1,3,2,3,4,3,3,3,1,3,2,3,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
+R540,2,3,3,2,1,3,1,2,1,2,1,5,5,2,5,5,3,5,3,2,5,3,5,5,2,3,1,5,Female,18-24 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R541,5,4,5,5,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,4,4,2,4,4,4,4,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R542,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,4,4,4,4,4,4,4,4,4,Female,25-34 years,University Teacher,Daffodil internation university ,CSE,Good,Yes,
+R543,4,4,3,4,4,3,4,3,3,4,4,3,4,4,4,4,4,3,3,4,2,2,3,3,2,4,4,4,Female,35-44 years,University Teacher,Daffodil internation university,CSE,Good,Yes,
+R544,4,5,3,5,4,4,4,5,3,4,4,4,4,3,4,4,4,5,4,3,4,3,4,4,4,4,5,2,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R545,4,5,5,4,4,5,4,5,3,4,4,4,5,4,5,4,3,4,5,5,1,2,4,4,3,4,4,5,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R546,4,4,3,4,5,5,4,5,4,4,5,4,5,4,5,4,4,3,4,4,4,4,4,5,5,4,4,4,Male,25-34 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R547,4,4,5,5,3,5,4,5,4,5,4,3,4,4,4,3,5,3,4,4,3,4,4,3,4,4,4,5,Male,25-34 years,Bachelor's Student,Daffodil internation university,CSE,High,Yes,
+R548,2,3,2,2,3,3,3,2,3,2,2,4,4,4,4,4,3,4,4,4,4,4,4,3,4,2,2,2,Female,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R549,5,5,5,4,5,5,5,5,4,5,5,4,3,3,4,4,1,2,2,2,5,4,5,4,4,3,5,3,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,High,Yes,
+R550,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,2,2,2,2,4,3,3,3,4,2,4,2,Male,35-44 years,Master's Student,Daffodil internation university,CSE,High,Yes,
+R551,4,4,4,3,3,3,4,3,3,3,3,3,4,4,4,4,4,4,4,4,4,4,4,4,4,3,3,2,Male,25-34 years,Bachelor's Student,Daffodil International University ,CSE,Good,Yes,
+R552,5,5,5,5,5,5,5,5,5,5,4,2,2,2,2,3,5,5,5,5,5,5,5,5,5,5,5,5,Male,35-44 years,Bachelor's Student,Daffodil International University ,CSE,High,Yes,
+R553,5,4,5,4,5,5,4,3,3,3,3,4,3,3,4,3,3,3,2,2,3,4,3,3,4,2,4,2,Male,18-24 years,Bachelor's Student,Daffodil internation university ,CSE,Good,Yes,
