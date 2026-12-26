@@ -1,6 +1,6 @@
 B1:Z3532
 1 [None, 'SmartPLS report', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
-2 [None, 'Please cite the use of SmartPLS: Ringle, C. M., Wende, S., and Becker, J.-M. 2024. "SmartPLS 4." Bönningstedt: SmartPLS, https://www.smartpls.com.', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+2 [None, 'Please cite the use of SmartPLS: Ringle, C. M., Wende, S., and Becker, J.-M. 2024. "SmartPLS 4." BÃ¶nningstedt: SmartPLS, https://www.smartpls.com.', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
 3 [None, 'back to navigation', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
 6 [None, 'Final results', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
 8 [None, 'Path coefficients', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
